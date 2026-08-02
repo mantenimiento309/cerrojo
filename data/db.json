@@ -1,0 +1,2745 @@
+{
+  "version": 7,
+  "users": [
+    {
+      "id": "user_candidate",
+      "role": "candidate",
+      "email": "candidato@demo.com",
+      "name": "Andrea Pérez",
+      "passwordHash": "9YwKrv15NFA7UMfjNyQY0A:qxd8KKNnxmjLi0HFzS4HL9t4PpRDOY91t4gkXPNE_ao",
+      "status": "active",
+      "createdAt": "2026-07-03T07:29:33.212Z"
+    },
+    {
+      "id": "user_company",
+      "role": "company",
+      "email": "empresa@demo.com",
+      "name": "Banco Horizonte",
+      "passwordHash": "TXvkhnE6d-fWPQUTiIxdiw:EsqxTPG6Jnz-9n9HmX2FbNjnfWGvujc618Yk2_L3YPQ",
+      "status": "active",
+      "createdAt": "2026-07-03T07:29:33.212Z"
+    },
+    {
+      "id": "user_company_ops",
+      "role": "company",
+      "email": "ops@demo.com",
+      "name": "Innova Shared Services",
+      "passwordHash": "SAavmvp9Lf-dWuhgH2MlxA:G014mZDkBmrKSQwZk3Tn9yfQxb11jCkJMd76jAWtvl4",
+      "status": "active",
+      "createdAt": "2026-07-03T07:29:33.212Z"
+    },
+    {
+      "id": "user_operator",
+      "role": "operator",
+      "email": "operador@demo.com",
+      "name": "Operador Técnico",
+      "passwordHash": "Sh7LBaCNgq7CL-OVcZpkig:VDEBX9j2HycFnTY61QAlM0d3etnYxXaTA1fVgHxwPjk",
+      "status": "active",
+      "createdAt": "2026-07-03T07:29:33.212Z"
+    },
+    {
+      "id": "user_lowwnKEddNrZ",
+      "role": "candidate",
+      "email": "miltonjosue236@gmail.com",
+      "name": "Milton Ramirez",
+      "passwordHash": "zCuza5cA1loXbgMYG3IO1A:fEFza_h66Cx5qNU7nr1pO_WWF5ofszmWNmsVmiRDWYM",
+      "status": "active",
+      "createdAt": "2026-07-06T06:21:39.581Z"
+    },
+    {
+      "id": "user_XI-le2K18RgS",
+      "role": "company",
+      "email": "milton.ramirez@catolica.com",
+      "name": "Empresa ficticia",
+      "passwordHash": "3JNZvAO6SLVqn63kXTICTQ:sXlF_61n_1xE-D5KRF-MHsfWgd_3Cs8KYWsvHt2ymts",
+      "status": "active",
+      "createdAt": "2026-07-11T22:36:00.096Z"
+    },
+    {
+      "id": "user_iwY_IXQUzveJ",
+      "role": "candidate",
+      "email": "kratosmk2024@gmail.com",
+      "name": "David Oswaldo Magaña Pacheco",
+      "passwordHash": "sOm4t2tgj1eDvy1IuToteA:DTx_9QPSbF14tRZSgtorda5lqUrDV7fgQ-bwZ0yXnvU",
+      "status": "active",
+      "createdAt": "2026-07-11T22:36:26.372Z",
+      "publicKey": {
+        "kty": "EC",
+        "crv": "P-256",
+        "x": "i6SY4WH97cQwbmIIiicKBm5VocuNh7cqg08fK2YLQTw",
+        "y": "tWm-e9RAxmMEVUDY22XP1hiapFNcr979aRWbEkTidnI"
+      }
+    },
+    {
+      "id": "user_11dc5FdBTlhc",
+      "role": "company",
+      "email": "cable@ilabor.lat",
+      "name": "Computrabajo",
+      "passwordHash": "2oKVbMNWs0wIgCYEwyn5fw:kwVfGUhraRGIwIigHNDkeGwqLf85c2oJ_dmva12W1NY",
+      "status": "active",
+      "createdAt": "2026-07-11T22:37:08.563Z"
+    },
+    {
+      "id": "user_XF5ILfI1P5_i",
+      "role": "candidate",
+      "email": "miltonramirez5121@gmail.com",
+      "name": "Milton Ramirez",
+      "passwordHash": "RQ_Ib07LxqgeD7XoM-X6lw:3YD0kXpoA-G87pVl-y2FyN4nqScVHZXEOGQVayM7Ua4",
+      "status": "active",
+      "createdAt": "2026-07-11T22:44:38.050Z"
+    },
+    {
+      "id": "user_G2ZnUnFf8jLq",
+      "role": "company",
+      "email": "david.magana2@catolica.edu.sv",
+      "name": "bhkybg",
+      "passwordHash": "Irea2fuQUkMtMrGZk0mtAQ:r51PS9JgVtdZolL76K6MdDokaUODXvLpKmpKmsuEupA",
+      "status": "active",
+      "createdAt": "2026-07-31T20:56:18.732Z",
+      "publicKey": {
+        "kty": "EC",
+        "crv": "P-256",
+        "x": "y44Dq5VTPTe3MzDbmsOIIGWEaXrsSJIQOP3GM2rGXrA",
+        "y": "st04IFQQWptN9Lzy4wxarM8C6i217lnBWqEnG0328Q4"
+      }
+    }
+  ],
+  "sessions": [
+    {
+      "id": "sess__sOfnubiGRUb",
+      "userId": "user_G2ZnUnFf8jLq",
+      "ipHash": "eff8e7ca506627fe",
+      "createdAt": "2026-07-31T21:00:25.153Z",
+      "expiresAt": "2026-08-01T09:00:25.153Z"
+    }
+  ],
+  "candidates": [
+    {
+      "id": "cand_andrea",
+      "userId": "user_candidate",
+      "firstName": "Andrea",
+      "lastName": "Pérez",
+      "headline": "Analista de datos y operaciones",
+      "phone": "7000-0000",
+      "department": "San Salvador",
+      "municipality": "San Salvador",
+      "salaryExpectation": 1200,
+      "availability": "Inmediata",
+      "summary": "Perfil inicial con CV cifrado localmente, postulaciones privadas y salas temporales.",
+      "skills": [
+        "Excel avanzado",
+        "SQL",
+        "Atención al cliente",
+        "Procesos"
+      ],
+      "education": [
+        {
+          "title": "Licenciatura en Administración",
+          "institution": "Universidad Demo",
+          "year": "2022"
+        }
+      ],
+      "experience": [
+        {
+          "role": "Analista de operaciones",
+          "company": "Empresa Demo",
+          "period": "2022-2025"
+        }
+      ],
+      "createdAt": "2026-07-03T07:29:33.212Z"
+    },
+    {
+      "id": "cand_11OM7C-aOXQl",
+      "userId": "user_lowwnKEddNrZ",
+      "firstName": "Milton",
+      "lastName": "Ramirez",
+      "headline": "Ingeniero en software",
+      "phone": "",
+      "department": "Santa ana",
+      "municipality": "Santa ana",
+      "salaryExpectation": 1000,
+      "availability": "Inmediata",
+      "summary": "",
+      "skills": [],
+      "education": [],
+      "experience": [],
+      "createdAt": "2026-07-06T06:21:39.582Z"
+    },
+    {
+      "id": "cand_rA5n66fGbkHe",
+      "userId": "user_iwY_IXQUzveJ",
+      "firstName": "David Oswaldo",
+      "lastName": "Magaña Pacheco",
+      "headline": "Ing",
+      "phone": "755302564",
+      "department": "Santa Ana",
+      "municipality": "",
+      "salaryExpectation": 900,
+      "availability": "",
+      "summary": "",
+      "skills": [],
+      "education": [],
+      "experience": [],
+      "createdAt": "2026-07-11T22:36:26.374Z"
+    },
+    {
+      "id": "cand_7mqzILH5T4dW",
+      "userId": "user_XF5ILfI1P5_i",
+      "firstName": "Milton",
+      "lastName": "Ramirez",
+      "headline": "",
+      "phone": "",
+      "department": "",
+      "municipality": "",
+      "salaryExpectation": 0,
+      "availability": "",
+      "summary": "",
+      "skills": [],
+      "education": [],
+      "experience": [],
+      "createdAt": "2026-07-11T22:44:38.050Z"
+    }
+  ],
+  "companies": [
+    {
+      "id": "co_banco",
+      "ownerUserId": "user_company",
+      "commercialName": "Banco Horizonte",
+      "legalName": "Banco Horizonte, S.A.",
+      "sector": "Banca | Servicios Financieros",
+      "size": "1001+",
+      "department": "San Salvador",
+      "municipality": "San Salvador",
+      "description": "Institución financiera interesada en reclutamiento privado, control de documentos y trazabilidad sin exponer datos.",
+      "contactName": "María López",
+      "contactRole": "RRHH",
+      "phone": "2200-1000",
+      "website": "https://banco-horizonte.example",
+      "riskProfile": "Alto control de datos",
+      "createdAt": "2026-07-03T07:29:33.212Z",
+      "status": "active",
+      "verification": {
+        "status": "verified",
+        "notes": "Documentación legal validada por operador técnico.",
+        "verifiedAt": "2026-07-04T05:02:36.627Z",
+        "verifiedBy": "user_operator"
+      }
+    },
+    {
+      "id": "co_ops",
+      "ownerUserId": "user_company_ops",
+      "commercialName": "Innova Shared Services",
+      "legalName": "Innova Shared Services, S.A. de C.V.",
+      "sector": "Operaciones | BPO",
+      "size": "501-1000",
+      "department": "La Libertad",
+      "municipality": "Antiguo Cuscatlán",
+      "description": "Operación regional con contratación por perfiles y chats privados temporales.",
+      "contactName": "Carlos Mejía",
+      "contactRole": "Recruiting Lead",
+      "phone": "2200-2000",
+      "website": "",
+      "riskProfile": "Medio",
+      "createdAt": "2026-07-03T07:29:33.212Z",
+      "status": "active",
+      "verification": {
+        "status": "pending",
+        "notes": "",
+        "verifiedAt": null,
+        "verifiedBy": null
+      }
+    },
+    {
+      "id": "co_health",
+      "ownerUserId": null,
+      "commercialName": "Clínica Nova",
+      "legalName": "Clínica Nova, S.A.",
+      "sector": "Salud",
+      "size": "101-500",
+      "department": "San Salvador",
+      "municipality": "San Salvador",
+      "description": "Contratación de personal médico y técnico.",
+      "contactName": "",
+      "contactRole": "",
+      "phone": "",
+      "website": "",
+      "riskProfile": "Medio",
+      "createdAt": "2026-07-03T07:29:33.212Z",
+      "status": "active",
+      "verification": {
+        "status": "verified",
+        "notes": "Verificación demostrativa desde consola de operador.",
+        "verifiedAt": "2026-07-04T05:02:36.627Z",
+        "verifiedBy": "user_operator"
+      }
+    },
+    {
+      "id": "co_data",
+      "ownerUserId": null,
+      "commercialName": "DataBridge SV",
+      "legalName": "DataBridge SV, S.A.",
+      "sector": "Informática | Internet",
+      "size": "51-100",
+      "department": "San Salvador",
+      "municipality": "San Salvador",
+      "description": "Equipo de tecnología, datos y soporte.",
+      "contactName": "",
+      "contactRole": "",
+      "phone": "",
+      "website": "",
+      "riskProfile": "Medio",
+      "createdAt": "2026-07-03T07:29:33.212Z",
+      "status": "active",
+      "verification": {
+        "status": "rejected",
+        "notes": "Falta documentación legal vigente; pendiente de reenvío.",
+        "verifiedAt": "2026-07-04T05:02:36.627Z",
+        "verifiedBy": "user_operator"
+      }
+    },
+    {
+      "id": "co_6q_k9JV59wCf",
+      "ownerUserId": "user_XI-le2K18RgS",
+      "commercialName": "Empresa ficticia",
+      "legalName": "",
+      "sector": "Salud",
+      "size": "100",
+      "department": "",
+      "municipality": "",
+      "description": "Revision cv",
+      "contactName": "72778169",
+      "contactRole": "10",
+      "phone": "",
+      "website": "",
+      "riskProfile": "Pendiente de clasificación",
+      "status": "active",
+      "verification": {
+        "status": "verified",
+        "notes": "",
+        "verifiedAt": "2026-07-11T22:43:17.634Z",
+        "verifiedBy": "user_operator"
+      },
+      "createdAt": "2026-07-11T22:36:00.097Z"
+    },
+    {
+      "id": "co_ccdxLAytMuL_",
+      "ownerUserId": "user_11dc5FdBTlhc",
+      "commercialName": "Computrabajo",
+      "legalName": "Computraba",
+      "sector": "banca",
+      "size": "1",
+      "department": "",
+      "municipality": "",
+      "description": "Cv sensibles",
+      "contactName": "700000",
+      "contactRole": "7000000",
+      "phone": "",
+      "website": "",
+      "riskProfile": "Pendiente de clasificación",
+      "status": "active",
+      "verification": {
+        "status": "verified",
+        "notes": "",
+        "verifiedAt": "2026-07-11T22:43:28.304Z",
+        "verifiedBy": "user_operator"
+      },
+      "createdAt": "2026-07-11T22:37:08.563Z"
+    },
+    {
+      "id": "co_dU5bLkRoHLyZ",
+      "ownerUserId": "user_G2ZnUnFf8jLq",
+      "commercialName": "bhkybg",
+      "legalName": "khb",
+      "sector": "Tecnologia",
+      "size": "70",
+      "department": "",
+      "municipality": "",
+      "description": "bkh",
+      "contactName": "Mary P",
+      "contactRole": "se",
+      "phone": "",
+      "website": "",
+      "riskProfile": "Pendiente de clasificación",
+      "status": "active",
+      "verification": {
+        "status": "pending",
+        "notes": "",
+        "verifiedAt": null,
+        "verifiedBy": null
+      },
+      "createdAt": "2026-07-31T20:56:18.732Z"
+    }
+  ],
+  "jobs": [
+    {
+      "id": "job_riesgo",
+      "companyId": "co_banco",
+      "title": "Analista de Riesgo Operativo",
+      "area": "Banca | Servicios Financieros",
+      "department": "San Salvador",
+      "municipality": "San Salvador",
+      "modality": "Híbrido",
+      "salaryMin": 1100,
+      "salaryMax": 1600,
+      "contractType": "Tiempo completo",
+      "description": "Control interno, matrices de riesgo, conciliación de hallazgos y documentación de procesos para auditorías internas.",
+      "requirements": [
+        "Excel avanzado",
+        "Gestión de riesgo",
+        "Comunicación clara",
+        "Controles internos"
+      ],
+      "seniority": "Semi senior",
+      "schedule": "Lunes a viernes",
+      "privacyLevel": "Alta",
+      "vacancies": 2,
+      "routeHint": "Metrocentro · Centro financiero",
+      "benefits": [
+        "Seguro médico",
+        "Bonos por desempeño",
+        "Home office parcial"
+      ],
+      "tags": [
+        "Riesgo",
+        "Auditoría",
+        "Banca"
+      ],
+      "education": "Administración, Economía, Ingeniería o carreras afines",
+      "languages": [
+        "Español nativo"
+      ],
+      "hiringProcess": [
+        "Postulación",
+        "Revisión del perfil público",
+        "Entrevista y chat privado (1 hora)",
+        "Autorización del CV (3 días)",
+        "Contratación"
+      ],
+      "status": "active",
+      "expiresAt": "2026-08-02T07:29:33.380Z",
+      "createdAt": "2026-07-03T07:29:33.381Z",
+      "moderation": {
+        "status": "active",
+        "notes": "",
+        "moderatedAt": null,
+        "moderatedBy": null
+      }
+    },
+    {
+      "id": "job_cajero",
+      "companyId": "co_banco",
+      "title": "Ejecutivo de Servicio Bancario",
+      "area": "Banca | Servicios Financieros",
+      "department": "San Salvador",
+      "municipality": "San Salvador",
+      "modality": "Presencial",
+      "salaryMin": 650,
+      "salaryMax": 900,
+      "contractType": "Tiempo completo",
+      "description": "Atención a clientes, manejo de procesos bancarios, validación documental y apertura de productos financieros.",
+      "requirements": [
+        "Experiencia en servicio",
+        "Disponibilidad",
+        "Buena presentación",
+        "Manejo de caja"
+      ],
+      "seniority": "Junior",
+      "schedule": "Horario bancario",
+      "privacyLevel": "Media",
+      "vacancies": 4,
+      "routeHint": "Agencias San Salvador",
+      "benefits": [
+        "Prestaciones de ley",
+        "Capacitación pagada",
+        "Crecimiento interno"
+      ],
+      "tags": [
+        "Servicio al cliente",
+        "Caja",
+        "Banco"
+      ],
+      "education": "Bachillerato o estudios universitarios",
+      "languages": [
+        "Español nativo"
+      ],
+      "hiringProcess": [
+        "Postulación",
+        "Revisión del perfil público",
+        "Entrevista y chat privado (1 hora)",
+        "Autorización del CV (3 días)",
+        "Contratación"
+      ],
+      "status": "active",
+      "expiresAt": "2026-07-31T07:29:33.381Z",
+      "createdAt": "2026-07-03T07:29:33.381Z",
+      "moderation": {
+        "status": "active",
+        "notes": "",
+        "moderatedAt": null,
+        "moderatedBy": null
+      }
+    },
+    {
+      "id": "job_cumplimiento",
+      "companyId": "co_banco",
+      "title": "Oficial de Cumplimiento KYC",
+      "area": "Banca | Servicios Financieros",
+      "department": "San Salvador",
+      "municipality": "San Salvador",
+      "modality": "Híbrido",
+      "salaryMin": 1500,
+      "salaryMax": 2200,
+      "contractType": "Tiempo completo",
+      "description": "Debida diligencia, revisión KYC/AML, matrices de riesgo cliente y documentación para entes reguladores.",
+      "requirements": [
+        "KYC",
+        "AML",
+        "Excel avanzado",
+        "Redacción ejecutiva"
+      ],
+      "seniority": "Senior",
+      "schedule": "Lunes a viernes",
+      "privacyLevel": "Crítica",
+      "vacancies": 1,
+      "routeHint": "Torre financiera · rutas 30B / 52",
+      "benefits": [
+        "Seguro privado",
+        "Estabilidad bancaria",
+        "Certificaciones"
+      ],
+      "tags": [
+        "AML",
+        "KYC",
+        "Regulatorio"
+      ],
+      "education": "Derecho, Finanzas, Auditoría o carreras afines",
+      "languages": [
+        "Inglés intermedio"
+      ],
+      "hiringProcess": [
+        "Postulación",
+        "Revisión del perfil público",
+        "Entrevista y chat privado (1 hora)",
+        "Autorización del CV (3 días)",
+        "Contratación"
+      ],
+      "status": "active",
+      "expiresAt": "2026-08-14T07:29:33.381Z",
+      "createdAt": "2026-07-03T07:29:33.381Z",
+      "moderation": {
+        "status": "active",
+        "notes": "",
+        "moderatedAt": null,
+        "moderatedBy": null
+      }
+    },
+    {
+      "id": "job_soporte",
+      "companyId": "co_data",
+      "title": "Soporte Técnico N2",
+      "area": "Informática | Internet",
+      "department": "San Salvador",
+      "municipality": "San Salvador",
+      "modality": "Híbrido",
+      "salaryMin": 850,
+      "salaryMax": 1200,
+      "contractType": "Tiempo completo",
+      "description": "Soporte técnico remoto, documentación de incidentes, escalamiento a infraestructura y atención bajo SLA.",
+      "requirements": [
+        "Windows/Linux",
+        "Redes básicas",
+        "Inglés intermedio",
+        "Ticketing"
+      ],
+      "seniority": "Semi senior",
+      "schedule": "Rotativo con guardias",
+      "privacyLevel": "Media",
+      "vacancies": 3,
+      "routeHint": "Zona Escalón · híbrido 3/2",
+      "benefits": [
+        "Equipo corporativo",
+        "Certificaciones",
+        "Seguro"
+      ],
+      "tags": [
+        "Helpdesk",
+        "Infraestructura",
+        "SLA"
+      ],
+      "education": "Técnico en sistemas o ingeniería",
+      "languages": [
+        "Inglés intermedio"
+      ],
+      "hiringProcess": [
+        "Postulación",
+        "Revisión del perfil público",
+        "Entrevista y chat privado (1 hora)",
+        "Autorización del CV (3 días)",
+        "Contratación"
+      ],
+      "status": "active",
+      "expiresAt": "2026-08-12T07:29:33.381Z",
+      "createdAt": "2026-07-03T07:29:33.381Z",
+      "moderation": {
+        "status": "active",
+        "notes": "",
+        "moderatedAt": null,
+        "moderatedBy": null
+      }
+    },
+    {
+      "id": "job_data",
+      "companyId": "co_data",
+      "title": "Data Analyst Junior",
+      "area": "Informática | Internet",
+      "department": "San Salvador",
+      "municipality": "San Salvador",
+      "modality": "Remoto",
+      "salaryMin": 900,
+      "salaryMax": 1300,
+      "contractType": "Tiempo completo",
+      "description": "Reportería, SQL básico, limpieza de datos, dashboards y análisis operativo para equipos regionales.",
+      "requirements": [
+        "SQL",
+        "Power BI",
+        "Excel",
+        "Pensamiento analítico"
+      ],
+      "seniority": "Junior",
+      "schedule": "Flexible",
+      "privacyLevel": "Alta",
+      "vacancies": 2,
+      "routeHint": "Remoto con reuniones quincenales",
+      "benefits": [
+        "Trabajo remoto",
+        "Mentoría",
+        "Bonos por proyecto"
+      ],
+      "tags": [
+        "Data",
+        "BI",
+        "SQL"
+      ],
+      "education": "Estudios en informática, estadística o administración",
+      "languages": [
+        "Inglés intermedio"
+      ],
+      "hiringProcess": [
+        "Postulación",
+        "Revisión del perfil público",
+        "Entrevista y chat privado (1 hora)",
+        "Autorización del CV (3 días)",
+        "Contratación"
+      ],
+      "status": "active",
+      "expiresAt": "2026-08-17T07:29:33.381Z",
+      "createdAt": "2026-07-03T07:29:33.381Z",
+      "moderation": {
+        "status": "active",
+        "notes": "",
+        "moderatedAt": null,
+        "moderatedBy": null
+      }
+    },
+    {
+      "id": "job_sec",
+      "companyId": "co_data",
+      "title": "Analista de Seguridad de Información",
+      "area": "Informática | Internet",
+      "department": "San Salvador",
+      "municipality": "San Salvador",
+      "modality": "Híbrido",
+      "salaryMin": 1600,
+      "salaryMax": 2400,
+      "contractType": "Tiempo completo",
+      "description": "Monitoreo de controles, revisión de accesos, evidencias ISO 27001 y coordinación de respuesta ante incidentes.",
+      "requirements": [
+        "ISO 27001",
+        "Gestión de accesos",
+        "SIEM",
+        "Análisis de incidentes"
+      ],
+      "seniority": "Senior",
+      "schedule": "Lunes a viernes",
+      "privacyLevel": "Crítica",
+      "vacancies": 1,
+      "routeHint": "Híbrido · centro corporativo",
+      "benefits": [
+        "Seguro privado",
+        "Formación internacional",
+        "Bono anual"
+      ],
+      "tags": [
+        "Ciberseguridad",
+        "ISO",
+        "Riesgo tecnológico"
+      ],
+      "education": "Ingeniería en sistemas o experiencia equivalente",
+      "languages": [
+        "Inglés avanzado"
+      ],
+      "hiringProcess": [
+        "Postulación",
+        "Revisión del perfil público",
+        "Entrevista y chat privado (1 hora)",
+        "Autorización del CV (3 días)",
+        "Contratación"
+      ],
+      "status": "active",
+      "expiresAt": "2026-08-22T07:29:33.381Z",
+      "createdAt": "2026-07-03T07:29:33.381Z",
+      "moderation": {
+        "status": "active",
+        "notes": "",
+        "moderatedAt": null,
+        "moderatedBy": null
+      }
+    },
+    {
+      "id": "job_bpo",
+      "companyId": "co_ops",
+      "title": "Agente de Operaciones Bilingüe",
+      "area": "Call Center | BPO",
+      "department": "La Libertad",
+      "municipality": "Antiguo Cuscatlán",
+      "modality": "Presencial",
+      "salaryMin": 700,
+      "salaryMax": 1000,
+      "contractType": "Turnos rotativos",
+      "description": "Gestión de casos, comunicación con clientes, control de métricas de calidad y documentación de tickets.",
+      "requirements": [
+        "Inglés avanzado",
+        "Computación básica",
+        "Orientación al cliente",
+        "Digitación"
+      ],
+      "seniority": "Junior",
+      "schedule": "Turnos rotativos",
+      "privacyLevel": "Media",
+      "vacancies": 12,
+      "routeHint": "Santa Elena · rutas 42 / 101D",
+      "benefits": [
+        "Bonos por idioma",
+        "Transporte nocturno",
+        "Capacitación"
+      ],
+      "tags": [
+        "Bilingüe",
+        "Operaciones",
+        "BPO"
+      ],
+      "education": "Bachillerato completo",
+      "languages": [
+        "Inglés avanzado"
+      ],
+      "hiringProcess": [
+        "Postulación",
+        "Revisión del perfil público",
+        "Entrevista y chat privado (1 hora)",
+        "Autorización del CV (3 días)",
+        "Contratación"
+      ],
+      "status": "active",
+      "expiresAt": "2026-07-28T07:29:33.381Z",
+      "createdAt": "2026-07-03T07:29:33.381Z",
+      "moderation": {
+        "status": "active",
+        "notes": "",
+        "moderatedAt": null,
+        "moderatedBy": null
+      }
+    },
+    {
+      "id": "job_opslead",
+      "companyId": "co_ops",
+      "title": "Supervisor de Operaciones Regionales",
+      "area": "Operaciones | Logística",
+      "department": "La Libertad",
+      "municipality": "Antiguo Cuscatlán",
+      "modality": "Presencial",
+      "salaryMin": 1200,
+      "salaryMax": 1800,
+      "contractType": "Tiempo completo",
+      "description": "Gestión de equipo, seguimiento de KPIs, planes de mejora y coordinación con clientes regionales.",
+      "requirements": [
+        "Liderazgo",
+        "Excel avanzado",
+        "Métricas operativas",
+        "Inglés intermedio"
+      ],
+      "seniority": "Semi senior",
+      "schedule": "Lunes a viernes + cierres",
+      "privacyLevel": "Alta",
+      "vacancies": 1,
+      "routeHint": "Santa Elena · parqueo disponible",
+      "benefits": [
+        "Bono por KPIs",
+        "Seguro",
+        "Plan carrera"
+      ],
+      "tags": [
+        "Supervisión",
+        "KPIs",
+        "Operaciones"
+      ],
+      "education": "Administración, Ingeniería Industrial o afines",
+      "languages": [
+        "Inglés intermedio"
+      ],
+      "hiringProcess": [
+        "Postulación",
+        "Revisión del perfil público",
+        "Entrevista y chat privado (1 hora)",
+        "Autorización del CV (3 días)",
+        "Contratación"
+      ],
+      "status": "active",
+      "expiresAt": "2026-08-05T07:29:33.381Z",
+      "createdAt": "2026-07-03T07:29:33.381Z",
+      "moderation": {
+        "status": "active",
+        "notes": "",
+        "moderatedAt": null,
+        "moderatedBy": null
+      }
+    },
+    {
+      "id": "job_med",
+      "companyId": "co_health",
+      "title": "Técnico de Emergencias Médicas",
+      "area": "Salud",
+      "department": "San Salvador",
+      "municipality": "San Salvador",
+      "modality": "Presencial",
+      "salaryMin": 500,
+      "salaryMax": 700,
+      "contractType": "Turnos",
+      "description": "Atención inicial, traslado seguro, coordinación con equipo médico y control de inventario de ambulancia.",
+      "requirements": [
+        "Credenciales vigentes",
+        "Disponibilidad de turnos",
+        "Primeros auxilios"
+      ],
+      "seniority": "Junior",
+      "schedule": "Turnos 24/48",
+      "privacyLevel": "Media",
+      "vacancies": 5,
+      "routeHint": "Base médica San Salvador",
+      "benefits": [
+        "Uniformes",
+        "Seguro de vida",
+        "Horas extra"
+      ],
+      "tags": [
+        "Emergencias",
+        "Salud",
+        "Turnos"
+      ],
+      "education": "Técnico en emergencias médicas",
+      "languages": [
+        "Español nativo"
+      ],
+      "hiringProcess": [
+        "Postulación",
+        "Revisión del perfil público",
+        "Entrevista y chat privado (1 hora)",
+        "Autorización del CV (3 días)",
+        "Contratación"
+      ],
+      "status": "active",
+      "expiresAt": "2026-08-08T07:29:33.381Z",
+      "createdAt": "2026-07-03T07:29:33.381Z",
+      "moderation": {
+        "status": "active",
+        "notes": "",
+        "moderatedAt": null,
+        "moderatedBy": null
+      }
+    },
+    {
+      "id": "job_medico",
+      "companyId": "co_health",
+      "title": "Médico General para Teleorientación",
+      "area": "Salud",
+      "department": "San Salvador",
+      "municipality": "San Salvador",
+      "modality": "Remoto",
+      "salaryMin": 1100,
+      "salaryMax": 1600,
+      "contractType": "Servicios profesionales",
+      "description": "Atención de teleorientación, criterio clínico inicial y derivación a red de centros autorizados.",
+      "requirements": [
+        "JVPM vigente",
+        "Telemedicina",
+        "Comunicación empática"
+      ],
+      "seniority": "Semi senior",
+      "schedule": "Turnos flexibles",
+      "privacyLevel": "Alta",
+      "vacancies": 3,
+      "routeHint": "Remoto",
+      "benefits": [
+        "Flexibilidad",
+        "Pago por bloque",
+        "Plataforma clínica"
+      ],
+      "tags": [
+        "Telemedicina",
+        "Salud",
+        "Remoto"
+      ],
+      "education": "Doctorado en Medicina",
+      "languages": [
+        "Español nativo"
+      ],
+      "hiringProcess": [
+        "Postulación",
+        "Revisión del perfil público",
+        "Entrevista y chat privado (1 hora)",
+        "Autorización del CV (3 días)",
+        "Contratación"
+      ],
+      "status": "active",
+      "expiresAt": "2026-08-10T07:29:33.381Z",
+      "createdAt": "2026-07-03T07:29:33.381Z",
+      "moderation": {
+        "status": "active",
+        "notes": "",
+        "moderatedAt": null,
+        "moderatedBy": null
+      }
+    },
+    {
+      "id": "job_lab",
+      "companyId": "co_health",
+      "title": "Coordinador de Laboratorio Clínico",
+      "area": "Salud",
+      "department": "San Salvador",
+      "municipality": "San Salvador",
+      "modality": "Presencial",
+      "salaryMin": 950,
+      "salaryMax": 1400,
+      "contractType": "Tiempo completo",
+      "description": "Coordinación de procesos de laboratorio, control de calidad y seguimiento a muestras críticas.",
+      "requirements": [
+        "Laboratorio clínico",
+        "Control de calidad",
+        "Liderazgo"
+      ],
+      "seniority": "Semi senior",
+      "schedule": "Lunes a sábado",
+      "privacyLevel": "Alta",
+      "vacancies": 1,
+      "routeHint": "Colonia Médica",
+      "benefits": [
+        "Seguro",
+        "Capacitación técnica",
+        "Uniformes"
+      ],
+      "tags": [
+        "Laboratorio",
+        "Calidad",
+        "Salud"
+      ],
+      "education": "Licenciatura en Laboratorio Clínico",
+      "languages": [
+        "Español nativo"
+      ],
+      "hiringProcess": [
+        "Postulación",
+        "Revisión del perfil público",
+        "Entrevista y chat privado (1 hora)",
+        "Autorización del CV (3 días)",
+        "Contratación"
+      ],
+      "status": "active",
+      "expiresAt": "2026-08-16T07:29:33.381Z",
+      "createdAt": "2026-07-03T07:29:33.381Z",
+      "moderation": {
+        "status": "active",
+        "notes": "",
+        "moderatedAt": null,
+        "moderatedBy": null
+      }
+    },
+    {
+      "id": "job_ZEDefWrCQpLh",
+      "companyId": "co_6q_k9JV59wCf",
+      "title": "PRUEBA",
+      "area": "bANCA",
+      "department": "San Salvador",
+      "municipality": "San Salvador",
+      "modality": "Presencial",
+      "salaryMin": 600,
+      "salaryMax": 900,
+      "contractType": "Tiempo completo",
+      "description": "Hola",
+      "requirements": [],
+      "seniority": "Junior",
+      "schedule": "Lunes a viernes",
+      "privacyLevel": "Alta",
+      "vacancies": 1,
+      "routeHint": "",
+      "benefits": [],
+      "tags": [],
+      "education": "",
+      "languages": [],
+      "hiringProcess": [
+        "Postulación",
+        "Revisión del perfil público",
+        "Entrevista y chat privado (1 hora)",
+        "Autorización del CV (3 días)",
+        "Contratación"
+      ],
+      "status": "active",
+      "expiresAt": "2026-08-10T22:36:49.390Z",
+      "createdAt": "2026-07-11T22:36:49.390Z",
+      "moderation": {
+        "status": "active",
+        "notes": "",
+        "moderatedAt": null,
+        "moderatedBy": null
+      }
+    },
+    {
+      "id": "job_JGxp2lpdRrUH",
+      "companyId": "co_ccdxLAytMuL_",
+      "title": "analista junior",
+      "area": "banca",
+      "department": "San Salvador",
+      "municipality": "San Salvador",
+      "modality": "Presencial",
+      "salaryMin": 500,
+      "salaryMax": 600,
+      "contractType": "Tiempo completo",
+      "description": "varios",
+      "requirements": [
+        "datos"
+      ],
+      "seniority": "Junior",
+      "schedule": "viernes",
+      "privacyLevel": "Alta",
+      "vacancies": 1,
+      "routeHint": "30-B",
+      "benefits": [
+        "seguros"
+      ],
+      "tags": [
+        "banco"
+      ],
+      "education": "",
+      "languages": [],
+      "hiringProcess": [
+        "Postulación",
+        "Revisión del perfil público",
+        "Entrevista y chat privado (1 hora)",
+        "Autorización del CV (3 días)",
+        "Contratación"
+      ],
+      "status": "active",
+      "expiresAt": "2026-08-10T22:47:40.600Z",
+      "createdAt": "2026-07-11T22:47:40.600Z",
+      "moderation": {
+        "status": "active",
+        "notes": "",
+        "moderatedAt": null,
+        "moderatedBy": null
+      }
+    },
+    {
+      "id": "job_E42RpfZ8TKf5",
+      "companyId": "co_dU5bLkRoHLyZ",
+      "title": "C#",
+      "area": "Programacion",
+      "department": "San Salvador",
+      "municipality": "San Salvador",
+      "modality": "Presencial",
+      "salaryMin": 2,
+      "salaryMax": 4,
+      "contractType": "Tiempo completo",
+      "description": "hmb",
+      "requirements": [
+        "gjvy"
+      ],
+      "seniority": "Junior",
+      "schedule": "Lunes a viernes",
+      "privacyLevel": "Alta",
+      "vacancies": 1,
+      "routeHint": "15 av sur",
+      "benefits": [
+        "tgf"
+      ],
+      "tags": [
+        "Banco"
+      ],
+      "education": "",
+      "languages": [],
+      "hiringProcess": [
+        "Postulación",
+        "Revisión del perfil público",
+        "Entrevista y chat privado (1 hora)",
+        "Autorización del CV (3 días)",
+        "Contratación"
+      ],
+      "status": "active",
+      "expiresAt": "2026-08-30T20:56:58.288Z",
+      "createdAt": "2026-07-31T20:56:58.288Z"
+    }
+  ],
+  "applications": [
+    {
+      "id": "app_demo",
+      "jobId": "job_riesgo",
+      "candidateId": "cand_andrea",
+      "companyId": "co_banco",
+      "status": "interview",
+      "note": "Aplicación inicial con sala privada.",
+      "createdAt": "2026-07-03T07:29:33.212Z",
+      "updatedAt": "2026-07-03T07:29:33.212Z",
+      "roomId": "room_demo",
+      "cvAccess": {
+        "status": "none",
+        "shareId": null,
+        "requestId": null,
+        "requestedAt": null,
+        "respondedAt": null,
+        "expiresAt": null,
+        "wrappedCvKey": null,
+        "wrappedCvKeyAlg": null,
+        "viewedAt": null,
+        "wrappedForCompanyKeyFingerprint": null,
+        "wrappedForCandidateKeyFingerprint": null
+      },
+      "statusHistory": [
+        {
+          "status": "interview",
+          "at": "2026-07-03T07:29:33.212Z"
+        }
+      ],
+      "completedAt": null
+    },
+    {
+      "id": "app_p-7ohpyxsuSb",
+      "jobId": "job_data",
+      "candidateId": "cand_11OM7C-aOXQl",
+      "companyId": "co_data",
+      "status": "review",
+      "note": "",
+      "shareId": null,
+      "createdAt": "2026-07-06T06:22:49.213Z",
+      "updatedAt": "2026-07-06T06:22:49.213Z",
+      "roomId": null,
+      "cvAccess": {
+        "status": "none",
+        "shareId": null,
+        "requestId": null,
+        "requestedAt": null,
+        "respondedAt": null,
+        "expiresAt": null,
+        "wrappedCvKey": null,
+        "wrappedCvKeyAlg": null,
+        "viewedAt": null,
+        "wrappedForCompanyKeyFingerprint": null,
+        "wrappedForCandidateKeyFingerprint": null
+      },
+      "statusHistory": [
+        {
+          "status": "review",
+          "at": "2026-07-06T06:22:49.213Z"
+        }
+      ],
+      "completedAt": null
+    },
+    {
+      "id": "app_BwkEqcQmbTv5",
+      "jobId": "job_JGxp2lpdRrUH",
+      "candidateId": "cand_7mqzILH5T4dW",
+      "companyId": "co_ccdxLAytMuL_",
+      "status": "hired",
+      "note": "",
+      "shareId": null,
+      "createdAt": "2026-07-11T22:48:31.458Z",
+      "updatedAt": "2026-07-11T23:00:34.231Z",
+      "roomId": "room_PGszfRUpCua_",
+      "cvAccess": {
+        "status": "none",
+        "shareId": null,
+        "requestId": null,
+        "requestedAt": null,
+        "respondedAt": null,
+        "expiresAt": null,
+        "wrappedCvKey": null,
+        "wrappedCvKeyAlg": null,
+        "viewedAt": null,
+        "wrappedForCompanyKeyFingerprint": null,
+        "wrappedForCandidateKeyFingerprint": null
+      },
+      "statusHistory": [
+        {
+          "status": "hired",
+          "at": "2026-07-11T23:00:34.231Z"
+        }
+      ],
+      "completedAt": "2026-07-11T23:00:34.231Z"
+    },
+    {
+      "id": "app_l7hAv9yohnHy",
+      "jobId": "job_JGxp2lpdRrUH",
+      "candidateId": "cand_rA5n66fGbkHe",
+      "companyId": "co_ccdxLAytMuL_",
+      "status": "hired",
+      "note": "",
+      "shareId": null,
+      "createdAt": "2026-07-11T22:49:00.998Z",
+      "updatedAt": "2026-07-11T23:02:29.877Z",
+      "roomId": "room_OwK4Y5ppInXF",
+      "cvAccess": {
+        "status": "none",
+        "shareId": null,
+        "requestId": null,
+        "requestedAt": null,
+        "respondedAt": null,
+        "expiresAt": null,
+        "wrappedCvKey": null,
+        "wrappedCvKeyAlg": null,
+        "viewedAt": null,
+        "wrappedForCompanyKeyFingerprint": null,
+        "wrappedForCandidateKeyFingerprint": null
+      },
+      "statusHistory": [
+        {
+          "status": "hired",
+          "at": "2026-07-11T23:02:29.877Z"
+        }
+      ],
+      "completedAt": "2026-07-11T23:02:29.877Z"
+    },
+    {
+      "id": "app_4FTbxTksnSd7",
+      "jobId": "job_ZEDefWrCQpLh",
+      "candidateId": "cand_rA5n66fGbkHe",
+      "companyId": "co_6q_k9JV59wCf",
+      "status": "review",
+      "note": "",
+      "shareId": null,
+      "createdAt": "2026-07-11T22:53:06.396Z",
+      "updatedAt": "2026-07-11T22:53:06.396Z",
+      "roomId": null,
+      "cvAccess": {
+        "status": "none",
+        "shareId": null,
+        "requestId": null,
+        "requestedAt": null,
+        "respondedAt": null,
+        "expiresAt": null,
+        "wrappedCvKey": null,
+        "wrappedCvKeyAlg": null,
+        "viewedAt": null,
+        "wrappedForCompanyKeyFingerprint": null,
+        "wrappedForCandidateKeyFingerprint": null
+      },
+      "statusHistory": [
+        {
+          "status": "review",
+          "at": "2026-07-11T22:53:06.396Z"
+        }
+      ],
+      "completedAt": null
+    },
+    {
+      "id": "app_YgqxdV2tZMQO",
+      "jobId": "job_data",
+      "candidateId": "cand_rA5n66fGbkHe",
+      "companyId": "co_data",
+      "status": "review",
+      "note": "",
+      "shareId": null,
+      "createdAt": "2026-07-11T22:55:53.756Z",
+      "updatedAt": "2026-07-11T22:55:53.756Z",
+      "roomId": null,
+      "cvAccess": {
+        "status": "none",
+        "shareId": null,
+        "requestId": null,
+        "requestedAt": null,
+        "respondedAt": null,
+        "expiresAt": null,
+        "wrappedCvKey": null,
+        "wrappedCvKeyAlg": null,
+        "viewedAt": null,
+        "wrappedForCompanyKeyFingerprint": null,
+        "wrappedForCandidateKeyFingerprint": null
+      },
+      "statusHistory": [
+        {
+          "status": "review",
+          "at": "2026-07-11T22:55:53.756Z"
+        }
+      ],
+      "completedAt": null
+    },
+    {
+      "id": "app_EieD3LkLMK5m",
+      "jobId": "job_bpo",
+      "candidateId": "cand_rA5n66fGbkHe",
+      "companyId": "co_ops",
+      "status": "review",
+      "note": "",
+      "shareId": null,
+      "createdAt": "2026-07-15T21:00:38.214Z",
+      "updatedAt": "2026-07-15T21:00:38.214Z",
+      "roomId": null,
+      "cvAccess": {
+        "status": "none",
+        "shareId": null,
+        "requestId": null,
+        "requestedAt": null,
+        "respondedAt": null,
+        "expiresAt": null,
+        "wrappedCvKey": null,
+        "wrappedCvKeyAlg": null,
+        "viewedAt": null,
+        "wrappedForCompanyKeyFingerprint": null,
+        "wrappedForCandidateKeyFingerprint": null
+      },
+      "statusHistory": [
+        {
+          "status": "review",
+          "at": "2026-07-15T21:00:38.214Z"
+        }
+      ],
+      "completedAt": null
+    },
+    {
+      "id": "app_xnaAh7I5Te2k",
+      "jobId": "job_E42RpfZ8TKf5",
+      "candidateId": "cand_rA5n66fGbkHe",
+      "companyId": "co_dU5bLkRoHLyZ",
+      "status": "hired",
+      "note": "",
+      "shareId": null,
+      "createdAt": "2026-07-31T20:58:53.670Z",
+      "updatedAt": "2026-07-31T21:04:23.509Z",
+      "completedAt": "2026-07-31T21:04:23.509Z",
+      "statusHistory": [
+        {
+          "status": "applied",
+          "at": "2026-07-31T20:58:53.670Z"
+        },
+        {
+          "status": "review",
+          "at": "2026-07-31T20:59:19.948Z",
+          "actorRole": "company"
+        },
+        {
+          "status": "interview",
+          "at": "2026-07-31T20:59:23.992Z",
+          "actorRole": "company"
+        },
+        {
+          "status": "hired",
+          "at": "2026-07-31T21:04:23.509Z",
+          "actorRole": "company"
+        }
+      ],
+      "roomId": "room_ttucLA3OiiY4",
+      "cvAccess": {
+        "status": "revoked",
+        "shareId": "share_zd6AxbwEOv4w",
+        "requestId": "rq_g9nzn7JDc-5H",
+        "requestedAt": "2026-07-31T20:59:23.994Z",
+        "respondedAt": "2026-07-31T20:59:56.506Z",
+        "expiresAt": "2026-08-03T20:59:56.506Z",
+        "wrappedCvKey": {
+          "iv": "OwpB2L9bqwULmwuo",
+          "ciphertext": "dEg9YXrVGSAGm5aXktvMXKZvi8T1KLUT9eB7gNAmu0nc6mSqBqVsOotAllu8err0hspAHkJsEKonk30"
+        },
+        "wrappedCvKeyAlg": "ECDH-P256+AES-GCM-256",
+        "wrappedForCompanyKeyFingerprint": "d621f1beac49f51d44e35834",
+        "wrappedForCandidateKeyFingerprint": "811ecd479f67fdd03f9e4050",
+        "viewedAt": "2026-07-31T21:04:19.647Z"
+      }
+    }
+  ],
+  "rooms": [
+    {
+      "id": "room_demo",
+      "title": "Sala privada · Andrea Pérez / Banco Horizonte",
+      "kind": "application",
+      "candidateId": "cand_andrea",
+      "companyId": "co_banco",
+      "applicationId": "app_demo",
+      "createdBy": "user_company",
+      "keyFingerprint": "local-demo-key",
+      "expiresAt": "2026-07-10T07:29:33.381Z",
+      "status": "expired",
+      "createdAt": "2026-07-03T07:29:33.212Z",
+      "currentEpoch": 1,
+      "epochs": [
+        {
+          "epoch": 1,
+          "keyFingerprint": "local-demo-key",
+          "wrappedKey": null,
+          "wrappedKeyAlg": null,
+          "wrappedBy": "user_company",
+          "createdAt": "2026-07-03T07:29:33.212Z",
+          "expiresAt": "2026-07-15T04:19:13.177Z"
+        }
+      ]
+    },
+    {
+      "id": "room_pdtoWuQntEz6",
+      "title": "Sala privada · Milton Ramirez / DataBridge SV",
+      "kind": "application",
+      "candidateId": "cand_11OM7C-aOXQl",
+      "companyId": "co_data",
+      "applicationId": "app_p-7ohpyxsuSb",
+      "createdBy": "user_lowwnKEddNrZ",
+      "keyFingerprint": "227c2f9344c6ad675b66fed6",
+      "expiresAt": "2026-07-20T06:22:49.214Z",
+      "status": "expired",
+      "createdAt": "2026-07-06T06:22:49.214Z",
+      "currentEpoch": 1,
+      "epochs": [
+        {
+          "epoch": 1,
+          "keyFingerprint": "227c2f9344c6ad675b66fed6",
+          "wrappedKey": null,
+          "wrappedKeyAlg": null,
+          "wrappedBy": "user_lowwnKEddNrZ",
+          "createdAt": "2026-07-06T06:22:49.214Z",
+          "expiresAt": "2026-07-15T04:19:13.177Z"
+        }
+      ],
+      "closedAt": "2026-07-31T20:25:14.421Z"
+    },
+    {
+      "id": "room_PGszfRUpCua_",
+      "title": "Sala privada · Milton Ramirez / Computrabajo",
+      "kind": "application",
+      "candidateId": "cand_7mqzILH5T4dW",
+      "companyId": "co_ccdxLAytMuL_",
+      "applicationId": "app_BwkEqcQmbTv5",
+      "createdBy": "user_XF5ILfI1P5_i",
+      "keyFingerprint": "4293abae3558ba15a809aa75",
+      "expiresAt": "2026-07-25T22:48:31.458Z",
+      "status": "expired",
+      "createdAt": "2026-07-11T22:48:31.458Z",
+      "currentEpoch": 1,
+      "epochs": [
+        {
+          "epoch": 1,
+          "keyFingerprint": "4293abae3558ba15a809aa75",
+          "wrappedKey": null,
+          "wrappedKeyAlg": null,
+          "wrappedBy": "user_XF5ILfI1P5_i",
+          "createdAt": "2026-07-11T22:48:31.458Z",
+          "expiresAt": "2026-07-15T04:19:13.177Z"
+        }
+      ]
+    },
+    {
+      "id": "room_OwK4Y5ppInXF",
+      "title": "Sala privada · David Oswaldo Magaña Pacheco / Computrabajo",
+      "kind": "application",
+      "candidateId": "cand_rA5n66fGbkHe",
+      "companyId": "co_ccdxLAytMuL_",
+      "applicationId": "app_l7hAv9yohnHy",
+      "createdBy": "user_iwY_IXQUzveJ",
+      "keyFingerprint": "f3d64bc62742afb28d8b19bb",
+      "expiresAt": "2026-07-25T22:49:00.998Z",
+      "status": "expired",
+      "createdAt": "2026-07-11T22:49:00.998Z",
+      "currentEpoch": 1,
+      "epochs": [
+        {
+          "epoch": 1,
+          "keyFingerprint": "f3d64bc62742afb28d8b19bb",
+          "wrappedKey": null,
+          "wrappedKeyAlg": null,
+          "wrappedBy": "user_iwY_IXQUzveJ",
+          "createdAt": "2026-07-11T22:49:00.998Z",
+          "expiresAt": "2026-07-15T04:19:13.177Z"
+        }
+      ]
+    },
+    {
+      "id": "room_c9B48FsXLant",
+      "title": "Sala privada · David Oswaldo Magaña Pacheco / Empresa ficticia",
+      "kind": "application",
+      "candidateId": "cand_rA5n66fGbkHe",
+      "companyId": "co_6q_k9JV59wCf",
+      "applicationId": "app_4FTbxTksnSd7",
+      "createdBy": "user_iwY_IXQUzveJ",
+      "keyFingerprint": "dd054ae5b71520359774f2b6",
+      "expiresAt": "2026-07-25T22:53:06.397Z",
+      "status": "closed",
+      "createdAt": "2026-07-11T22:53:06.397Z",
+      "currentEpoch": 2,
+      "epochs": [
+        {
+          "epoch": 1,
+          "keyFingerprint": "dd054ae5b71520359774f2b6",
+          "wrappedKey": null,
+          "wrappedKeyAlg": null,
+          "wrappedBy": "user_iwY_IXQUzveJ",
+          "createdAt": "2026-07-11T22:53:06.397Z",
+          "expiresAt": "2026-07-15T04:19:13.177Z"
+        },
+        {
+          "epoch": 2,
+          "keyFingerprint": "47bfe7813b3d06dfb99b76fc",
+          "wrappedKey": null,
+          "wrappedKeyAlg": null,
+          "wrappedBy": "user_iwY_IXQUzveJ",
+          "createdAt": "2026-07-15T21:00:08.547Z",
+          "expiresAt": "2026-07-15T22:00:08.547Z"
+        }
+      ],
+      "closedAt": "2026-07-31T20:25:14.421Z"
+    },
+    {
+      "id": "room_MZcWbEahT_Ua",
+      "title": "Sala privada · David Oswaldo Magaña Pacheco / DataBridge SV",
+      "kind": "application",
+      "candidateId": "cand_rA5n66fGbkHe",
+      "companyId": "co_data",
+      "applicationId": "app_YgqxdV2tZMQO",
+      "createdBy": "user_iwY_IXQUzveJ",
+      "keyFingerprint": "fc11740e4c27532ecc08894e",
+      "expiresAt": "2026-07-25T22:55:53.756Z",
+      "status": "closed",
+      "createdAt": "2026-07-11T22:55:53.756Z",
+      "currentEpoch": 1,
+      "epochs": [
+        {
+          "epoch": 1,
+          "keyFingerprint": "fc11740e4c27532ecc08894e",
+          "wrappedKey": null,
+          "wrappedKeyAlg": null,
+          "wrappedBy": "user_iwY_IXQUzveJ",
+          "createdAt": "2026-07-11T22:55:53.756Z",
+          "expiresAt": "2026-07-15T04:19:13.177Z"
+        }
+      ],
+      "closedAt": "2026-07-31T20:25:14.421Z"
+    },
+    {
+      "id": "room_t6ah67IGx1mM",
+      "title": "Sala privada · David Oswaldo Magaña Pacheco / Innova Shared Services",
+      "kind": "application",
+      "candidateId": "cand_rA5n66fGbkHe",
+      "companyId": "co_ops",
+      "applicationId": "app_EieD3LkLMK5m",
+      "createdBy": "user_iwY_IXQUzveJ",
+      "currentEpoch": 1,
+      "epochs": [
+        {
+          "epoch": 1,
+          "keyFingerprint": "018e1864dc28ae8093fc281e",
+          "wrappedKey": null,
+          "wrappedKeyAlg": null,
+          "wrappedBy": "user_iwY_IXQUzveJ",
+          "createdAt": "2026-07-15T21:00:38.215Z",
+          "expiresAt": "2026-07-15T22:00:38.215Z"
+        }
+      ],
+      "expiresAt": "2026-07-29T21:00:38.215Z",
+      "status": "closed",
+      "createdAt": "2026-07-15T21:00:38.215Z",
+      "closedAt": "2026-07-31T20:25:14.421Z"
+    },
+    {
+      "id": "room_ttucLA3OiiY4",
+      "title": "Entrevista privada · David Oswaldo Magaña Pacheco / bhkybg",
+      "kind": "application-interview",
+      "candidateId": "cand_rA5n66fGbkHe",
+      "companyId": "co_dU5bLkRoHLyZ",
+      "applicationId": "app_xnaAh7I5Te2k",
+      "createdBy": "user_G2ZnUnFf8jLq",
+      "currentEpoch": 1,
+      "epochs": [
+        {
+          "epoch": 1,
+          "keyFingerprint": "7ee940dfbc0865fc04b36bd1",
+          "wrappedKey": {
+            "iv": "ftgHjPUH5bJh4j2N",
+            "ciphertext": "coezukrHAa11obUSh2OAS-gI83Oiz28u0cXJM1fnuyKykC7Lx04B68vAQT2FcMWQTxUEPQlq1oXWQSk"
+          },
+          "wrappedKeyAlg": "ECDH-P256+AES-GCM-256",
+          "wrappedBy": "user_G2ZnUnFf8jLq",
+          "createdAt": "2026-07-31T20:59:23.993Z",
+          "expiresAt": "2026-07-31T21:59:23.993Z"
+        }
+      ],
+      "expiresAt": "2026-07-31T21:59:23.993Z",
+      "status": "closed",
+      "createdAt": "2026-07-31T20:59:23.993Z",
+      "closedAt": "2026-07-31T21:04:23.510Z"
+    }
+  ],
+  "messages": [
+    {
+      "id": "msg_ItBHuMiPXHx4",
+      "roomId": "room_ttucLA3OiiY4",
+      "senderUserId": "user_iwY_IXQUzveJ",
+      "senderRole": "candidate",
+      "alg": "AES-GCM-256",
+      "iv": "QleVJwcJKfqFYrXb",
+      "ciphertext": "MI5NY0Hveyh7Pe0L5yW9skrqGIFhybp7TpXKMD1UOG60XwCzDoaR2OIqncWdNNfeOmiYPNsL4Q59CProX6DT4KpaAeI36hHabROfPjVY3KUA8xRTMfvWdoQ0fJ34-8K0",
+      "keyFingerprint": "7ee940dfbc0865fc04b36bd1",
+      "kind": "text",
+      "shareId": null,
+      "proof": "client-side-encrypted-before-fetch",
+      "createdAt": "2026-07-31T21:00:10.221Z",
+      "expiresAt": "2026-08-07T21:00:10.221Z"
+    },
+    {
+      "id": "msg_OSFADdwZZK5d",
+      "roomId": "room_ttucLA3OiiY4",
+      "senderUserId": "user_G2ZnUnFf8jLq",
+      "senderRole": "company",
+      "alg": "AES-GCM-256",
+      "iv": "a0BnpP0_UF4Uw3Qw",
+      "ciphertext": "Uea0A8n8Wo4pT1ScbSC0lt9_xoRkfQcQiw",
+      "keyFingerprint": "7ee940dfbc0865fc04b36bd1",
+      "kind": "text",
+      "shareId": null,
+      "proof": "client-side-encrypted-before-fetch",
+      "createdAt": "2026-07-31T21:00:45.864Z",
+      "expiresAt": "2026-08-07T21:00:45.864Z"
+    }
+  ],
+  "shares": [
+    {
+      "id": "share_sYACMlZkxOQE",
+      "ownerUserId": "user_iwY_IXQUzveJ",
+      "candidateId": "cand_rA5n66fGbkHe",
+      "title": "Screenshot_2026-07-11-16-39-30-338_com.android.chrome.jpg",
+      "fileName": "Screenshot_2026-07-11-16-39-30-338_com.android.chrome.jpg",
+      "mimeType": "image/jpeg",
+      "fileSize": 393911,
+      "sha256": "82ee655a8beca5f05c4eae363903576f8d221616d6446aa076083f6bffaa428c",
+      "keyFingerprint": "79aa05cccd90c3e729de1173",
+      "mode": "client-local-binary",
+      "serverStoredSourceBytes": 0,
+      "status": "revoked",
+      "policy": {
+        "requireOwnerOnline": true,
+        "envelopeTtlMinutes": 10,
+        "watermark": "",
+        "allowDownload": false
+      },
+      "createdAt": "2026-07-11T22:42:05.918Z",
+      "expiresAt": "2026-07-11T23:42:05.918Z",
+      "revokedAt": "2026-07-11T22:56:22.536Z"
+    },
+    {
+      "id": "share_xvEfwQulf9hF",
+      "ownerUserId": "user_XF5ILfI1P5_i",
+      "candidateId": "cand_7mqzILH5T4dW",
+      "title": "CV MILTON",
+      "fileName": "Informacion General.pdf",
+      "mimeType": "application/pdf",
+      "fileSize": 140028,
+      "sha256": "3d803e0ded2ed62f2b34270069e939c4193ae5530199557a5bd13559fcc82645",
+      "keyFingerprint": "d7a54296075fe9ee8ac9017a",
+      "mode": "client-local-binary",
+      "serverStoredSourceBytes": 0,
+      "status": "expired",
+      "policy": {
+        "requireOwnerOnline": true,
+        "envelopeTtlMinutes": 10,
+        "watermark": "",
+        "allowDownload": false
+      },
+      "createdAt": "2026-07-11T22:59:53.411Z",
+      "expiresAt": "2026-07-11T23:59:53.411Z"
+    },
+    {
+      "id": "share_zd6AxbwEOv4w",
+      "ownerUserId": "user_iwY_IXQUzveJ",
+      "candidateId": "cand_rA5n66fGbkHe",
+      "title": "CV D",
+      "fileName": "Currículum.pdf",
+      "mimeType": "application/pdf",
+      "fileSize": 50843,
+      "sha256": "63d3f24fef5ead171ffb1d64e1f533900f8a2ee7ec3090349f31af8d23339187",
+      "keyFingerprint": "5d1108f9361d9f8d8a3cd63c",
+      "mode": "client-local-binary",
+      "serverStoredSourceBytes": 0,
+      "status": "active",
+      "policy": {
+        "requireOwnerOnline": true,
+        "envelopeTtlMinutes": 10,
+        "watermark": "",
+        "allowDownload": false
+      },
+      "createdAt": "2026-07-31T20:58:24.296Z",
+      "expiresAt": "2026-08-07T20:58:24.296Z"
+    }
+  ],
+  "shareRequests": [
+    {
+      "id": "rq_ogfXRu_tFWHb",
+      "shareId": "share_xvEfwQulf9hF",
+      "viewerName": "empresa ficticia",
+      "viewerEmail": "miltonramirez5121@gmail.com",
+      "purpose": "",
+      "status": "served",
+      "createdAt": "2026-07-11T23:01:56.409Z",
+      "expiresAt": "2026-07-12T00:01:56.409Z",
+      "servedAt": "2026-07-11T23:02:21.863Z",
+      "applicationId": null
+    },
+    {
+      "id": "rq__jGDO1zrwkhL",
+      "shareId": "share_xvEfwQulf9hF",
+      "viewerName": "empresa ficticia",
+      "viewerEmail": "miltonramirez5121@gmail.com",
+      "purpose": "",
+      "status": "expired",
+      "createdAt": "2026-07-11T23:02:24.161Z",
+      "expiresAt": "2026-07-12T00:02:24.161Z",
+      "applicationId": null
+    },
+    {
+      "id": "rq_g9nzn7JDc-5H",
+      "shareId": "share_zd6AxbwEOv4w",
+      "applicationId": "app_xnaAh7I5Te2k",
+      "viewerName": "bhkybg",
+      "viewerEmail": "",
+      "purpose": "Solicitud de CV para entrevista · David Oswaldo Magaña Pacheco",
+      "status": "served",
+      "createdAt": "2026-07-31T20:59:23.994Z",
+      "expiresAt": "2026-08-03T20:59:56.506Z",
+      "respondedAt": "2026-07-31T20:59:56.506Z",
+      "servedAt": "2026-07-31T20:59:56.781Z"
+    }
+  ],
+  "envelopes": [
+    {
+      "id": "env_21HqzW8jaYIq",
+      "shareId": "share_xvEfwQulf9hF",
+      "requestId": "rq_ogfXRu_tFWHb",
+      "ownerUserId": "user_XF5ILfI1P5_i",
+      "alg": "AES-GCM-256",
+      "iv": "",
+      "ciphertext": "",
+      "keyFingerprint": "d7a54296075fe9ee8ac9017a",
+      "contentType": "application/pdf",
+      "fileName": "Informacion General.pdf",
+      "fileSize": 140028,
+      "sourceFileBytesStored": 0,
+      "status": "expired",
+      "createdAt": "2026-07-11T23:02:21.863Z",
+      "expiresAt": "2026-07-11T23:12:21.863Z"
+    },
+    {
+      "id": "env_8dKoJuQ3qm5W",
+      "shareId": "share_zd6AxbwEOv4w",
+      "requestId": "rq_g9nzn7JDc-5H",
+      "ownerUserId": "user_iwY_IXQUzveJ",
+      "alg": "AES-GCM-256",
+      "iv": "",
+      "ciphertext": "",
+      "keyFingerprint": "5d1108f9361d9f8d8a3cd63c",
+      "contentType": "application/pdf",
+      "fileName": "Currículum.pdf",
+      "fileSize": 50843,
+      "sourceFileBytesStored": 0,
+      "status": "revoked",
+      "createdAt": "2026-07-31T20:59:56.781Z",
+      "expiresAt": "2026-08-03T20:59:56.781Z"
+    }
+  ],
+  "shortLinks": [
+    {
+      "id": "short_BARzs9G2O49r",
+      "code": "pyjsl98t",
+      "targetType": "share",
+      "targetId": "share_sYACMlZkxOQE",
+      "createdBy": "user_iwY_IXQUzveJ",
+      "createdAt": "2026-07-11T22:42:05.919Z",
+      "expiresAt": "2026-07-11T23:42:05.918Z"
+    },
+    {
+      "id": "short_ypHgt2451JM6",
+      "code": "eyggmrkh",
+      "targetType": "share",
+      "targetId": "share_xvEfwQulf9hF",
+      "createdBy": "user_XF5ILfI1P5_i",
+      "createdAt": "2026-07-11T22:59:53.411Z",
+      "expiresAt": "2026-07-11T23:59:53.411Z"
+    },
+    {
+      "id": "short_pZnq9k7SUg4U",
+      "code": "iybxvxh6",
+      "targetType": "share",
+      "targetId": "share_zd6AxbwEOv4w",
+      "createdBy": "user_iwY_IXQUzveJ",
+      "createdAt": "2026-07-31T20:58:24.313Z",
+      "expiresAt": "2026-08-07T20:58:24.296Z"
+    }
+  ],
+  "audit": [
+    {
+      "id": "audit_EwmK7-pljRKB",
+      "actorUserId": "user_G2ZnUnFf8jLq",
+      "action": "application_status_changed",
+      "entityType": "application",
+      "entityId": "app_xnaAh7I5Te2k",
+      "meta": {
+        "previousStatus": "interview",
+        "status": "hired",
+        "roomId": "room_ttucLA3OiiY4",
+        "cvAccess": "revoked"
+      },
+      "createdAt": "2026-07-31T21:04:23.510Z"
+    },
+    {
+      "id": "audit_9kdilyT3vh9b",
+      "actorUserId": null,
+      "action": "encrypted_capsule_delivered",
+      "entityType": "share",
+      "entityId": "share_zd6AxbwEOv4w",
+      "meta": {
+        "requestId": "rq_g9nzn7JDc-5H",
+        "envelopeId": "env_8dKoJuQ3qm5W"
+      },
+      "createdAt": "2026-07-31T21:04:19.701Z"
+    },
+    {
+      "id": "audit_V8bnK86dGr0o",
+      "actorUserId": "user_G2ZnUnFf8jLq",
+      "action": "cv_view_requested",
+      "entityType": "application",
+      "entityId": "app_xnaAh7I5Te2k",
+      "meta": {
+        "requestId": "rq_g9nzn7JDc-5H",
+        "shareId": "share_zd6AxbwEOv4w"
+      },
+      "createdAt": "2026-07-31T21:04:19.648Z"
+    },
+    {
+      "id": "audit_Q4QRzPOjYLGo",
+      "actorUserId": null,
+      "action": "encrypted_capsule_delivered",
+      "entityType": "share",
+      "entityId": "share_zd6AxbwEOv4w",
+      "meta": {
+        "requestId": "rq_g9nzn7JDc-5H",
+        "envelopeId": "env_8dKoJuQ3qm5W"
+      },
+      "createdAt": "2026-07-31T21:01:46.070Z"
+    },
+    {
+      "id": "audit_N2wxN8qulaMQ",
+      "actorUserId": "user_G2ZnUnFf8jLq",
+      "action": "cv_view_requested",
+      "entityType": "application",
+      "entityId": "app_xnaAh7I5Te2k",
+      "meta": {
+        "requestId": "rq_g9nzn7JDc-5H",
+        "shareId": "share_zd6AxbwEOv4w"
+      },
+      "createdAt": "2026-07-31T21:01:46.047Z"
+    },
+    {
+      "id": "audit_E0pIx6DBj3tw",
+      "actorUserId": "user_G2ZnUnFf8jLq",
+      "action": "public_key_registered",
+      "entityType": "user",
+      "entityId": "user_G2ZnUnFf8jLq",
+      "meta": {},
+      "createdAt": "2026-07-31T21:01:01.816Z"
+    },
+    {
+      "id": "audit_62PjbKXLYWK7",
+      "actorUserId": "user_G2ZnUnFf8jLq",
+      "action": "encrypted_message_relayed",
+      "entityType": "room",
+      "entityId": "room_ttucLA3OiiY4",
+      "meta": {
+        "messageId": "msg_OSFADdwZZK5d",
+        "alg": "AES-GCM-256",
+        "cipherChars": 34
+      },
+      "createdAt": "2026-07-31T21:00:45.864Z"
+    },
+    {
+      "id": "audit_wSqXkzCRP3Ql",
+      "actorUserId": "user_G2ZnUnFf8jLq",
+      "action": "cv_view_requested",
+      "entityType": "application",
+      "entityId": "app_xnaAh7I5Te2k",
+      "meta": {
+        "requestId": "rq_g9nzn7JDc-5H",
+        "shareId": "share_zd6AxbwEOv4w"
+      },
+      "createdAt": "2026-07-31T21:00:28.920Z"
+    },
+    {
+      "id": "audit_NUjOi1G0OYja",
+      "actorUserId": "user_G2ZnUnFf8jLq",
+      "action": "session_started",
+      "entityType": "user",
+      "entityId": "user_G2ZnUnFf8jLq",
+      "meta": {
+        "section": "company"
+      },
+      "createdAt": "2026-07-31T21:00:25.153Z"
+    },
+    {
+      "id": "audit_Bg9cX3CEPnbZ",
+      "actorUserId": "user_iwY_IXQUzveJ",
+      "action": "session_closed",
+      "entityType": "user",
+      "entityId": "user_iwY_IXQUzveJ",
+      "meta": {},
+      "createdAt": "2026-07-31T21:00:14.448Z"
+    },
+    {
+      "id": "audit__fY3iwz4q5UR",
+      "actorUserId": "user_iwY_IXQUzveJ",
+      "action": "encrypted_message_relayed",
+      "entityType": "room",
+      "entityId": "room_ttucLA3OiiY4",
+      "meta": {
+        "messageId": "msg_ItBHuMiPXHx4",
+        "alg": "AES-GCM-256",
+        "cipherChars": 128
+      },
+      "createdAt": "2026-07-31T21:00:10.221Z"
+    },
+    {
+      "id": "audit_IsWHa6pv1R0i",
+      "actorUserId": "user_iwY_IXQUzveJ",
+      "action": "encrypted_capsule_relayed",
+      "entityType": "share",
+      "entityId": "share_zd6AxbwEOv4w",
+      "meta": {
+        "requestId": "rq_g9nzn7JDc-5H",
+        "cipherChars": 67812,
+        "ttlMinutes": 4320,
+        "sourceBytesStored": 0
+      },
+      "createdAt": "2026-07-31T20:59:56.781Z"
+    },
+    {
+      "id": "audit_j71hkAsUYygF",
+      "actorUserId": "user_iwY_IXQUzveJ",
+      "action": "cv_access_accepted",
+      "entityType": "application",
+      "entityId": "app_xnaAh7I5Te2k",
+      "meta": {
+        "shareId": "share_zd6AxbwEOv4w",
+        "expiresAt": "2026-08-03T20:59:56.506Z",
+        "keyDelivered": true
+      },
+      "createdAt": "2026-07-31T20:59:56.507Z"
+    },
+    {
+      "id": "audit_HIeLt3smqzBC",
+      "actorUserId": "user_iwY_IXQUzveJ",
+      "action": "session_started",
+      "entityType": "user",
+      "entityId": "user_iwY_IXQUzveJ",
+      "meta": {
+        "section": "candidate"
+      },
+      "createdAt": "2026-07-31T20:59:42.610Z"
+    },
+    {
+      "id": "audit_AOqluBGV1b0N",
+      "actorUserId": "user_G2ZnUnFf8jLq",
+      "action": "session_closed",
+      "entityType": "user",
+      "entityId": "user_G2ZnUnFf8jLq",
+      "meta": {},
+      "createdAt": "2026-07-31T20:59:29.380Z"
+    },
+    {
+      "id": "audit_aBp4_vbn0Unw",
+      "actorUserId": "user_G2ZnUnFf8jLq",
+      "action": "application_status_changed",
+      "entityType": "application",
+      "entityId": "app_xnaAh7I5Te2k",
+      "meta": {
+        "previousStatus": "review",
+        "status": "interview",
+        "roomId": "room_ttucLA3OiiY4",
+        "cvAccess": "requested"
+      },
+      "createdAt": "2026-07-31T20:59:23.995Z"
+    },
+    {
+      "id": "audit_nr5OgdbBt816",
+      "actorUserId": "user_G2ZnUnFf8jLq",
+      "action": "application_status_changed",
+      "entityType": "application",
+      "entityId": "app_xnaAh7I5Te2k",
+      "meta": {
+        "previousStatus": "applied",
+        "status": "review",
+        "roomId": null,
+        "cvAccess": "none"
+      },
+      "createdAt": "2026-07-31T20:59:19.950Z"
+    },
+    {
+      "id": "audit_T0RS5MExpBZE",
+      "actorUserId": "user_G2ZnUnFf8jLq",
+      "action": "session_started",
+      "entityType": "user",
+      "entityId": "user_G2ZnUnFf8jLq",
+      "meta": {
+        "section": "company"
+      },
+      "createdAt": "2026-07-31T20:59:16.327Z"
+    },
+    {
+      "id": "audit_WSUFkADRdFaS",
+      "actorUserId": "user_iwY_IXQUzveJ",
+      "action": "session_closed",
+      "entityType": "user",
+      "entityId": "user_iwY_IXQUzveJ",
+      "meta": {},
+      "createdAt": "2026-07-31T20:59:06.593Z"
+    },
+    {
+      "id": "audit_xCwdi7F1Aeqw",
+      "actorUserId": "user_iwY_IXQUzveJ",
+      "action": "application_created",
+      "entityType": "application",
+      "entityId": "app_xnaAh7I5Te2k",
+      "meta": {
+        "jobId": "job_E42RpfZ8TKf5",
+        "roomId": null,
+        "hasShare": false,
+        "status": "applied"
+      },
+      "createdAt": "2026-07-31T20:58:53.670Z"
+    },
+    {
+      "id": "audit_Q9aFabLZTMpo",
+      "actorUserId": "user_iwY_IXQUzveJ",
+      "action": "public_key_registered",
+      "entityType": "user",
+      "entityId": "user_iwY_IXQUzveJ",
+      "meta": {},
+      "createdAt": "2026-07-31T20:58:37.568Z"
+    },
+    {
+      "id": "audit_GqrbNuk1rZh_",
+      "actorUserId": "user_iwY_IXQUzveJ",
+      "action": "local_share_registered",
+      "entityType": "share",
+      "entityId": "share_zd6AxbwEOv4w",
+      "meta": {
+        "fileName": "Currículum.pdf",
+        "fileSize": 50843,
+        "sourceBytesStored": 0,
+        "shortCode": "iybxvxh6"
+      },
+      "createdAt": "2026-07-31T20:58:24.313Z"
+    },
+    {
+      "id": "audit_h_ZuZd8zvaec",
+      "actorUserId": "user_iwY_IXQUzveJ",
+      "action": "session_started",
+      "entityType": "user",
+      "entityId": "user_iwY_IXQUzveJ",
+      "meta": {
+        "section": "candidate"
+      },
+      "createdAt": "2026-07-31T20:57:15.204Z"
+    },
+    {
+      "id": "audit_RTsgeeED8hr7",
+      "actorUserId": "user_G2ZnUnFf8jLq",
+      "action": "session_closed",
+      "entityType": "user",
+      "entityId": "user_G2ZnUnFf8jLq",
+      "meta": {},
+      "createdAt": "2026-07-31T20:57:03.152Z"
+    },
+    {
+      "id": "audit_JxKLoYTgj-Ye",
+      "actorUserId": "user_G2ZnUnFf8jLq",
+      "action": "job_published_by_company",
+      "entityType": "job",
+      "entityId": "job_E42RpfZ8TKf5",
+      "meta": {
+        "companyId": "co_dU5bLkRoHLyZ"
+      },
+      "createdAt": "2026-07-31T20:56:58.288Z"
+    },
+    {
+      "id": "audit_nTP0f8WzEVar",
+      "actorUserId": "user_G2ZnUnFf8jLq",
+      "action": "public_key_registered",
+      "entityType": "user",
+      "entityId": "user_G2ZnUnFf8jLq",
+      "meta": {},
+      "createdAt": "2026-07-31T20:56:20.890Z"
+    },
+    {
+      "id": "audit_ZI8o-SO1DLLN",
+      "actorUserId": "user_G2ZnUnFf8jLq",
+      "action": "account_registered",
+      "entityType": "company",
+      "entityId": "user_G2ZnUnFf8jLq",
+      "meta": {
+        "role": "company"
+      },
+      "createdAt": "2026-07-31T20:56:18.766Z"
+    },
+    {
+      "id": "audit_96CjKXq6E0bq",
+      "actorUserId": "user_iwY_IXQUzveJ",
+      "action": "encrypted_message_relayed",
+      "entityType": "room",
+      "entityId": "room_t6ah67IGx1mM",
+      "meta": {
+        "messageId": "msg_PCeqHWbni5tJ",
+        "alg": "AES-GCM-256",
+        "cipherChars": 67
+      },
+      "createdAt": "2026-07-15T21:00:51.190Z"
+    },
+    {
+      "id": "audit_FvTXw0a6j2_1",
+      "actorUserId": "user_iwY_IXQUzveJ",
+      "action": "application_created",
+      "entityType": "application",
+      "entityId": "app_EieD3LkLMK5m",
+      "meta": {
+        "jobId": "job_bpo",
+        "roomId": "room_t6ah67IGx1mM",
+        "hasShare": false
+      },
+      "createdAt": "2026-07-15T21:00:38.215Z"
+    },
+    {
+      "id": "audit_p-hRN8n4C8LD",
+      "actorUserId": "user_iwY_IXQUzveJ",
+      "action": "encrypted_message_relayed",
+      "entityType": "room",
+      "entityId": "room_c9B48FsXLant",
+      "meta": {
+        "messageId": "msg_Qu1BGWiMviB9",
+        "alg": "AES-GCM-256",
+        "cipherChars": 42
+      },
+      "createdAt": "2026-07-15T21:00:16.032Z"
+    },
+    {
+      "id": "audit_YaEAopHFsg1j",
+      "actorUserId": "user_iwY_IXQUzveJ",
+      "action": "room_key_rotated",
+      "entityType": "room",
+      "entityId": "room_c9B48FsXLant",
+      "meta": {
+        "epoch": 2
+      },
+      "createdAt": "2026-07-15T21:00:08.549Z"
+    },
+    {
+      "id": "audit_BatPtBSNi-va",
+      "actorUserId": "user_iwY_IXQUzveJ",
+      "action": "public_key_registered",
+      "entityType": "user",
+      "entityId": "user_iwY_IXQUzveJ",
+      "meta": {},
+      "createdAt": "2026-07-15T20:59:57.922Z"
+    },
+    {
+      "id": "audit_Si4QNsfUIlvu",
+      "actorUserId": "user_iwY_IXQUzveJ",
+      "action": "session_started",
+      "entityType": "user",
+      "entityId": "user_iwY_IXQUzveJ",
+      "meta": {
+        "section": "candidate"
+      },
+      "createdAt": "2026-07-15T20:59:57.564Z"
+    },
+    {
+      "id": "audit_Cr3PM8eng9rF",
+      "actorUserId": "user_iwY_IXQUzveJ",
+      "action": "public_key_registered",
+      "entityType": "user",
+      "entityId": "user_iwY_IXQUzveJ",
+      "meta": {},
+      "createdAt": "2026-07-15T06:31:10.025Z"
+    },
+    {
+      "id": "audit_Dk_BOf1lOUJ5",
+      "actorUserId": "user_iwY_IXQUzveJ",
+      "action": "session_started",
+      "entityType": "user",
+      "entityId": "user_iwY_IXQUzveJ",
+      "meta": {
+        "section": "candidate"
+      },
+      "createdAt": "2026-07-15T06:31:09.740Z"
+    },
+    {
+      "id": "audit_rI1U2TENUTE3",
+      "actorUserId": "user_11dc5FdBTlhc",
+      "action": "application_status_changed",
+      "entityType": "application",
+      "entityId": "app_l7hAv9yohnHy",
+      "meta": {
+        "status": "hired"
+      },
+      "createdAt": "2026-07-11T23:02:29.877Z"
+    },
+    {
+      "id": "audit_bGPtyclTih2x",
+      "actorUserId": null,
+      "action": "encrypted_capsule_delivered",
+      "entityType": "share",
+      "entityId": "share_xvEfwQulf9hF",
+      "meta": {
+        "requestId": "rq_ogfXRu_tFWHb",
+        "envelopeId": "env_21HqzW8jaYIq"
+      },
+      "createdAt": "2026-07-11T23:02:24.497Z"
+    },
+    {
+      "id": "audit_uy0hCMiwnrou",
+      "actorUserId": null,
+      "action": "share_view_requested",
+      "entityType": "share",
+      "entityId": "share_xvEfwQulf9hF",
+      "meta": {
+        "requestId": "rq__jGDO1zrwkhL",
+        "viewer": "miltonramirez5121@gmail.com"
+      },
+      "createdAt": "2026-07-11T23:02:24.161Z"
+    },
+    {
+      "id": "audit_FliI5GxwbNmV",
+      "actorUserId": "user_XF5ILfI1P5_i",
+      "action": "encrypted_capsule_relayed",
+      "entityType": "share",
+      "entityId": "share_xvEfwQulf9hF",
+      "meta": {
+        "requestId": "rq_ogfXRu_tFWHb",
+        "cipherChars": 186726,
+        "ttlMinutes": 10,
+        "sourceBytesStored": 0
+      },
+      "createdAt": "2026-07-11T23:02:21.863Z"
+    },
+    {
+      "id": "audit_q6y88wq-lIdO",
+      "actorUserId": null,
+      "action": "share_view_requested",
+      "entityType": "share",
+      "entityId": "share_xvEfwQulf9hF",
+      "meta": {
+        "requestId": "rq_ogfXRu_tFWHb",
+        "viewer": "miltonramirez5121@gmail.com"
+      },
+      "createdAt": "2026-07-11T23:01:56.409Z"
+    },
+    {
+      "id": "audit_MXKZ3en8Lzx9",
+      "actorUserId": "user_11dc5FdBTlhc",
+      "action": "application_status_changed",
+      "entityType": "application",
+      "entityId": "app_BwkEqcQmbTv5",
+      "meta": {
+        "status": "hired"
+      },
+      "createdAt": "2026-07-11T23:00:34.231Z"
+    },
+    {
+      "id": "audit_2bjjwGUmC3Ya",
+      "actorUserId": "user_11dc5FdBTlhc",
+      "action": "application_status_changed",
+      "entityType": "application",
+      "entityId": "app_BwkEqcQmbTv5",
+      "meta": {
+        "status": "interview"
+      },
+      "createdAt": "2026-07-11T23:00:24.830Z"
+    },
+    {
+      "id": "audit_m7zDOFtviuH8",
+      "actorUserId": "user_XF5ILfI1P5_i",
+      "action": "local_share_registered",
+      "entityType": "share",
+      "entityId": "share_xvEfwQulf9hF",
+      "meta": {
+        "fileName": "Informacion General.pdf",
+        "fileSize": 140028,
+        "sourceBytesStored": 0,
+        "shortCode": "eyggmrkh"
+      },
+      "createdAt": "2026-07-11T22:59:53.411Z"
+    },
+    {
+      "id": "audit_vC6ohQLnvfKV",
+      "actorUserId": "user_iwY_IXQUzveJ",
+      "action": "encrypted_message_relayed",
+      "entityType": "room",
+      "entityId": "room_OwK4Y5ppInXF",
+      "meta": {
+        "messageId": "msg_Xmb08A19J6Ij",
+        "alg": "AES-GCM-256",
+        "cipherChars": 32
+      },
+      "createdAt": "2026-07-11T22:59:20.080Z"
+    },
+    {
+      "id": "audit_9lFHGaOEcq_b",
+      "actorUserId": "user_11dc5FdBTlhc",
+      "action": "application_status_changed",
+      "entityType": "application",
+      "entityId": "app_BwkEqcQmbTv5",
+      "meta": {
+        "status": "review"
+      },
+      "createdAt": "2026-07-11T22:59:11.153Z"
+    },
+    {
+      "id": "audit_rgRygW2hETMX",
+      "actorUserId": "user_11dc5FdBTlhc",
+      "action": "application_status_changed",
+      "entityType": "application",
+      "entityId": "app_l7hAv9yohnHy",
+      "meta": {
+        "status": "interview"
+      },
+      "createdAt": "2026-07-11T22:59:03.654Z"
+    },
+    {
+      "id": "audit_gqghIFwcHTYz",
+      "actorUserId": "user_11dc5FdBTlhc",
+      "action": "application_status_changed",
+      "entityType": "application",
+      "entityId": "app_BwkEqcQmbTv5",
+      "meta": {
+        "status": "interview"
+      },
+      "createdAt": "2026-07-11T22:58:56.910Z"
+    },
+    {
+      "id": "audit_GfoSs8t3Jv3-",
+      "actorUserId": "user_iwY_IXQUzveJ",
+      "action": "encrypted_message_relayed",
+      "entityType": "room",
+      "entityId": "room_c9B48FsXLant",
+      "meta": {
+        "messageId": "msg_uvsO3Uvle6hS",
+        "alg": "AES-GCM-256",
+        "cipherChars": 31
+      },
+      "createdAt": "2026-07-11T22:58:46.017Z"
+    },
+    {
+      "id": "audit_gLhrjUEQfroF",
+      "actorUserId": "user_iwY_IXQUzveJ",
+      "action": "share_revoked",
+      "entityType": "share",
+      "entityId": "share_sYACMlZkxOQE",
+      "meta": {},
+      "createdAt": "2026-07-11T22:56:22.536Z"
+    },
+    {
+      "id": "audit_68Z2sW7G3U4n",
+      "actorUserId": "user_11dc5FdBTlhc",
+      "action": "encrypted_message_relayed",
+      "entityType": "room",
+      "entityId": "room_OwK4Y5ppInXF",
+      "meta": {
+        "messageId": "msg_KXQLztkEqt3V",
+        "alg": "AES-GCM-256",
+        "cipherChars": 47
+      },
+      "createdAt": "2026-07-11T22:56:01.332Z"
+    },
+    {
+      "id": "audit_oGF7yucwfP4O",
+      "actorUserId": "user_iwY_IXQUzveJ",
+      "action": "application_created",
+      "entityType": "application",
+      "entityId": "app_YgqxdV2tZMQO",
+      "meta": {
+        "jobId": "job_data",
+        "roomId": "room_MZcWbEahT_Ua",
+        "hasShare": false
+      },
+      "createdAt": "2026-07-11T22:55:53.756Z"
+    },
+    {
+      "id": "audit_5mqvpcCfQEwK",
+      "actorUserId": "user_iwY_IXQUzveJ",
+      "action": "share_revoked",
+      "entityType": "share",
+      "entityId": "share_sYACMlZkxOQE",
+      "meta": {},
+      "createdAt": "2026-07-11T22:55:10.798Z"
+    },
+    {
+      "id": "audit_qLCbVsmm8Xmu",
+      "actorUserId": "user_11dc5FdBTlhc",
+      "action": "encrypted_message_relayed",
+      "entityType": "room",
+      "entityId": "room_OwK4Y5ppInXF",
+      "meta": {
+        "messageId": "msg_92Jqp9f7cO0D",
+        "alg": "AES-GCM-256",
+        "cipherChars": 32
+      },
+      "createdAt": "2026-07-11T22:54:10.767Z"
+    },
+    {
+      "id": "audit_RY9r_ldFCgHY",
+      "actorUserId": "user_11dc5FdBTlhc",
+      "action": "encrypted_message_relayed",
+      "entityType": "room",
+      "entityId": "room_PGszfRUpCua_",
+      "meta": {
+        "messageId": "msg_nl4v8RpF_Riq",
+        "alg": "AES-GCM-256",
+        "cipherChars": 34
+      },
+      "createdAt": "2026-07-11T22:53:49.012Z"
+    },
+    {
+      "id": "audit_jzaNyVfKGkAV",
+      "actorUserId": "user_11dc5FdBTlhc",
+      "action": "encrypted_message_relayed",
+      "entityType": "room",
+      "entityId": "room_PGszfRUpCua_",
+      "meta": {
+        "messageId": "msg_MJOoBN2ionxx",
+        "alg": "AES-GCM-256",
+        "cipherChars": 24
+      },
+      "createdAt": "2026-07-11T22:53:47.022Z"
+    },
+    {
+      "id": "audit_lbq4DVItYYHi",
+      "actorUserId": "user_iwY_IXQUzveJ",
+      "action": "encrypted_message_relayed",
+      "entityType": "room",
+      "entityId": "room_c9B48FsXLant",
+      "meta": {
+        "messageId": "msg_DBgD8RfQopL3",
+        "alg": "AES-GCM-256",
+        "cipherChars": 34
+      },
+      "createdAt": "2026-07-11T22:53:13.067Z"
+    },
+    {
+      "id": "audit_2_pbqa3jU9Hi",
+      "actorUserId": "user_iwY_IXQUzveJ",
+      "action": "application_created",
+      "entityType": "application",
+      "entityId": "app_4FTbxTksnSd7",
+      "meta": {
+        "jobId": "job_ZEDefWrCQpLh",
+        "roomId": "room_c9B48FsXLant",
+        "hasShare": false
+      },
+      "createdAt": "2026-07-11T22:53:06.397Z"
+    },
+    {
+      "id": "audit_72aeDGKH9xi5",
+      "actorUserId": "user_11dc5FdBTlhc",
+      "action": "encrypted_message_relayed",
+      "entityType": "room",
+      "entityId": "room_PGszfRUpCua_",
+      "meta": {
+        "messageId": "msg_tohyPoEGv-Z7",
+        "alg": "AES-GCM-256",
+        "cipherChars": 38
+      },
+      "createdAt": "2026-07-11T22:52:43.449Z"
+    },
+    {
+      "id": "audit_ZoDc6fwU-RpE",
+      "actorUserId": "user_XF5ILfI1P5_i",
+      "action": "encrypted_message_relayed",
+      "entityType": "room",
+      "entityId": "room_PGszfRUpCua_",
+      "meta": {
+        "messageId": "msg_Kaouo6CjPcBH",
+        "alg": "AES-GCM-256",
+        "cipherChars": 30
+      },
+      "createdAt": "2026-07-11T22:52:37.591Z"
+    },
+    {
+      "id": "audit_OjygYY6CtbZu",
+      "actorUserId": "user_11dc5FdBTlhc",
+      "action": "encrypted_message_relayed",
+      "entityType": "room",
+      "entityId": "room_PGszfRUpCua_",
+      "meta": {
+        "messageId": "msg_WhbEIt_SYZNv",
+        "alg": "AES-GCM-256",
+        "cipherChars": 27
+      },
+      "createdAt": "2026-07-11T22:51:54.269Z"
+    },
+    {
+      "id": "audit_9ToFs-MD89c1",
+      "actorUserId": "user_XF5ILfI1P5_i",
+      "action": "encrypted_message_relayed",
+      "entityType": "room",
+      "entityId": "room_PGszfRUpCua_",
+      "meta": {
+        "messageId": "msg_Urv1vQzdNG5A",
+        "alg": "AES-GCM-256",
+        "cipherChars": 27
+      },
+      "createdAt": "2026-07-11T22:49:12.357Z"
+    },
+    {
+      "id": "audit_fo5D1RHaFO2E",
+      "actorUserId": "user_iwY_IXQUzveJ",
+      "action": "application_created",
+      "entityType": "application",
+      "entityId": "app_l7hAv9yohnHy",
+      "meta": {
+        "jobId": "job_JGxp2lpdRrUH",
+        "roomId": "room_OwK4Y5ppInXF",
+        "hasShare": false
+      },
+      "createdAt": "2026-07-11T22:49:00.998Z"
+    },
+    {
+      "id": "audit_UWId5j8CzZfU",
+      "actorUserId": "user_XF5ILfI1P5_i",
+      "action": "application_created",
+      "entityType": "application",
+      "entityId": "app_BwkEqcQmbTv5",
+      "meta": {
+        "jobId": "job_JGxp2lpdRrUH",
+        "roomId": "room_PGszfRUpCua_",
+        "hasShare": false
+      },
+      "createdAt": "2026-07-11T22:48:31.458Z"
+    },
+    {
+      "id": "audit_iSyKfu85KnOc",
+      "actorUserId": "user_11dc5FdBTlhc",
+      "action": "job_published_by_company",
+      "entityType": "job",
+      "entityId": "job_JGxp2lpdRrUH",
+      "meta": {
+        "companyId": "co_ccdxLAytMuL_"
+      },
+      "createdAt": "2026-07-11T22:47:40.600Z"
+    },
+    {
+      "id": "audit_thbUgSIWIl86",
+      "actorUserId": "user_XF5ILfI1P5_i",
+      "action": "account_registered",
+      "entityType": "candidate",
+      "entityId": "user_XF5ILfI1P5_i",
+      "meta": {
+        "role": "candidate"
+      },
+      "createdAt": "2026-07-11T22:44:38.050Z"
+    },
+    {
+      "id": "audit_awBFahs3JFhv",
+      "actorUserId": "user_operator",
+      "action": "company_verification_updated",
+      "entityType": "company",
+      "entityId": "co_ccdxLAytMuL_",
+      "meta": {
+        "status": "verified"
+      },
+      "createdAt": "2026-07-11T22:43:28.304Z"
+    },
+    {
+      "id": "audit_XFSe5HZqsWK2",
+      "actorUserId": "user_operator",
+      "action": "company_verification_updated",
+      "entityType": "company",
+      "entityId": "co_6q_k9JV59wCf",
+      "meta": {
+        "status": "verified"
+      },
+      "createdAt": "2026-07-11T22:43:17.634Z"
+    },
+    {
+      "id": "audit_jd8bWJqBmUye",
+      "actorUserId": "user_operator",
+      "action": "operator_session_started",
+      "entityType": "user",
+      "entityId": "user_operator",
+      "meta": {},
+      "createdAt": "2026-07-11T22:43:06.172Z"
+    },
+    {
+      "id": "audit_anrR0YFOMm-j",
+      "actorUserId": "user_iwY_IXQUzveJ",
+      "action": "local_share_registered",
+      "entityType": "share",
+      "entityId": "share_sYACMlZkxOQE",
+      "meta": {
+        "fileName": "Screenshot_2026-07-11-16-39-30-338_com.android.chrome.jpg",
+        "fileSize": 393911,
+        "sourceBytesStored": 0,
+        "shortCode": "pyjsl98t"
+      },
+      "createdAt": "2026-07-11T22:42:05.919Z"
+    },
+    {
+      "id": "audit_wi8yY-9H6zib",
+      "actorUserId": "user_iwY_IXQUzveJ",
+      "action": "candidate_profile_updated",
+      "entityType": "candidate",
+      "entityId": "cand_rA5n66fGbkHe",
+      "meta": {},
+      "createdAt": "2026-07-11T22:39:09.919Z"
+    },
+    {
+      "id": "audit_1x4Z2exfFZD8",
+      "actorUserId": "user_XI-le2K18RgS",
+      "action": "session_closed",
+      "entityType": "user",
+      "entityId": "user_XI-le2K18RgS",
+      "meta": {},
+      "createdAt": "2026-07-11T22:38:56.616Z"
+    },
+    {
+      "id": "audit_l6Mvj_tz0qDu",
+      "actorUserId": "user_11dc5FdBTlhc",
+      "action": "account_registered",
+      "entityType": "company",
+      "entityId": "user_11dc5FdBTlhc",
+      "meta": {
+        "role": "company"
+      },
+      "createdAt": "2026-07-11T22:37:08.563Z"
+    },
+    {
+      "id": "audit_0xRVESxIWFen",
+      "actorUserId": "user_iwY_IXQUzveJ",
+      "action": "candidate_profile_updated",
+      "entityType": "candidate",
+      "entityId": "cand_rA5n66fGbkHe",
+      "meta": {},
+      "createdAt": "2026-07-11T22:37:03.228Z"
+    },
+    {
+      "id": "audit_T2q0i-BLLnXi",
+      "actorUserId": "user_XI-le2K18RgS",
+      "action": "job_published_by_company",
+      "entityType": "job",
+      "entityId": "job_ZEDefWrCQpLh",
+      "meta": {
+        "companyId": "co_6q_k9JV59wCf"
+      },
+      "createdAt": "2026-07-11T22:36:49.390Z"
+    },
+    {
+      "id": "audit_A6URJheNNgqu",
+      "actorUserId": "user_iwY_IXQUzveJ",
+      "action": "account_registered",
+      "entityType": "candidate",
+      "entityId": "user_iwY_IXQUzveJ",
+      "meta": {
+        "role": "candidate"
+      },
+      "createdAt": "2026-07-11T22:36:26.374Z"
+    },
+    {
+      "id": "audit_FEVa-_3P7W1l",
+      "actorUserId": "user_XI-le2K18RgS",
+      "action": "account_registered",
+      "entityType": "company",
+      "entityId": "user_XI-le2K18RgS",
+      "meta": {
+        "role": "company"
+      },
+      "createdAt": "2026-07-11T22:36:00.119Z"
+    },
+    {
+      "id": "audit_caFD2Ko3c7hL",
+      "actorUserId": "user_lowwnKEddNrZ",
+      "action": "session_closed",
+      "entityType": "user",
+      "entityId": "user_lowwnKEddNrZ",
+      "meta": {},
+      "createdAt": "2026-07-06T06:24:13.263Z"
+    },
+    {
+      "id": "audit_hEz8F0XnXWeR",
+      "actorUserId": "user_lowwnKEddNrZ",
+      "action": "encrypted_message_relayed",
+      "entityType": "room",
+      "entityId": "room_pdtoWuQntEz6",
+      "meta": {
+        "messageId": "msg_2_sJcJRqQG6u",
+        "alg": "AES-GCM-256",
+        "cipherChars": 27
+      },
+      "createdAt": "2026-07-06T06:22:57.843Z"
+    },
+    {
+      "id": "audit_JDWCNLaY2Ehx",
+      "actorUserId": "user_lowwnKEddNrZ",
+      "action": "application_created",
+      "entityType": "application",
+      "entityId": "app_p-7ohpyxsuSb",
+      "meta": {
+        "jobId": "job_data",
+        "roomId": "room_pdtoWuQntEz6",
+        "hasShare": false
+      },
+      "createdAt": "2026-07-06T06:22:49.214Z"
+    },
+    {
+      "id": "audit_Fnujj3ytCyjL",
+      "actorUserId": "user_lowwnKEddNrZ",
+      "action": "candidate_profile_updated",
+      "entityType": "candidate",
+      "entityId": "cand_11OM7C-aOXQl",
+      "meta": {},
+      "createdAt": "2026-07-06T06:21:47.696Z"
+    },
+    {
+      "id": "audit_1VWCp2Irqn_-",
+      "actorUserId": "user_lowwnKEddNrZ",
+      "action": "account_registered",
+      "entityType": "candidate",
+      "entityId": "user_lowwnKEddNrZ",
+      "meta": {
+        "role": "candidate"
+      },
+      "createdAt": "2026-07-06T06:21:39.616Z"
+    },
+    {
+      "id": "audit_WiCEZWRVEZX9",
+      "actorUserId": "user_operator",
+      "action": "operator_session_started",
+      "entityType": "user",
+      "entityId": "user_operator",
+      "meta": {},
+      "createdAt": "2026-07-04T05:03:03.320Z"
+    },
+    {
+      "id": "audit_U_le8DVEJ9lW",
+      "actorUserId": null,
+      "action": "system_seeded",
+      "entityType": "system",
+      "entityId": "seed",
+      "meta": {
+        "mode": "client-vault-relay"
+      },
+      "createdAt": "2026-07-03T07:29:33.212Z"
+    }
+  ]
+}
