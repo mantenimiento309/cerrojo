@@ -242,9 +242,13 @@ test('CV modal remains scrollable and closing it cannot block the page', () => {
   const closeModalSource = appSource.slice(closeStart, closeEnd);
 
   assert.equal(closeModalSource.includes('root.remove()'), true);
-  assert.equal(cssSource.includes('#modal-root:empty{display:none;pointer-events:none}'), true);
-  assert.match(cssSource, /#app-secure-view iframe\{pointer-events:auto;touch-action:auto/);
-  assert.equal(cssSource.includes('#app-secure-view iframe{pointer-events:none}'), false);
+  // Regex tolerantes al formato del CSS (con o sin espacios/newlines) — el
+  // contrato es la regla en sí, no el whitespace exacto en que se escribe.
+  assert.match(cssSource, /#modal-root:empty\s*\{[^}]*display:\s*none[^}]*pointer-events:\s*none[^}]*\}/);
+  assert.match(cssSource, /#app-secure-view\s+iframe\s*\{[^}]*pointer-events:\s*auto[^}]*touch-action:\s*auto/);
+  // Guardia crítica: nunca debe existir una regla que apague pointer-events
+  // sobre el iframe del visor (bloquearía el scroll del PDF).
+  assert.doesNotMatch(cssSource, /#app-secure-view\s+iframe\s*\{[^}]*pointer-events:\s*none/);
   assert.equal(appSource.includes('usingEmbeddedViewer'), true);
 });
 
@@ -256,4 +260,104 @@ test('operator overview is audit/proof, not approval workflow', async () => {
   assert.equal(overview.data.proof.sourceFileBytesStored, 0);
   assert.equal(typeof overview.data.counters.users, 'number');
   assert.equal(Object.prototype.hasOwnProperty.call(overview.data, 'approvalQueue'), false);
+});
+
+// Helper para los tests de bugs: crea candidato + empresa + share + application
+// llevada hasta 'interview' (que dispara triggerCvAccessRequest automático).
+// Publica un job propio en cada llamada para evitar chocar con estado dejado
+// por otros tests que corrieron antes en la misma instancia del servidor.
+async function setupInterviewScenario(label = 'bugfix') {
+  const stamp = `${label}-${Date.now()}-${Math.floor(Math.random() * 1e6)}`;
+  const candidateCookie = await login('candidate', 'candidato@demo.com', 'Demo12345!');
+  const companyCookie = await login('company', 'empresa@demo.com', 'Demo12345!');
+  const jobOut = await req('/api/company/jobs', { method: 'POST', cookie: companyCookie, body: {
+    title: `Repro ${stamp}`, area: 'Banca | Servicios Financieros', department: 'San Salvador', municipality: 'San Salvador',
+    modality: 'Híbrido', salaryMin: 900, salaryMax: 1500, description: 'Job de repro.', requirements: 'x'
+  } });
+  assert.equal(jobOut.res.status, 201, JSON.stringify(jobOut.data));
+  const jobId = jobOut.data.job.id;
+  const cv = await req('/api/shares', { method: 'POST', cookie: candidateCookie, body: {
+    title: `CV ${stamp}`, fileName: 'cv-bug.pdf', mimeType: 'application/pdf', fileSize: 4096,
+    sha256: 'sha-' + stamp, keyFingerprint: 'fp-' + stamp, expiresMinutes: 120
+  } });
+  assert.equal(cv.res.status, 201);
+  const apply = await req('/api/applications', { method: 'POST', cookie: candidateCookie, body: { jobId, shareId: cv.data.share.id } });
+  assert.ok([200, 201].includes(apply.res.status), JSON.stringify(apply.data));
+  const appId = apply.data.application.id;
+  await req(`/api/applications/${appId}/status`, { method: 'PATCH', cookie: companyCookie, body: { status: 'review' } });
+  const interview = await req(`/api/applications/${appId}/status`, { method: 'PATCH', cookie: companyCookie, body: {
+    status: 'interview', keyFingerprint: 'fp-int-' + stamp,
+    wrappedSessionKey: { iv: 'wrapped-iv', ciphertext: 'wrapped-room-key' }
+  } });
+  assert.equal(interview.res.status, 200, JSON.stringify(interview.data));
+  assert.equal(interview.data.application.cvAccess.status, 'requested');
+  return { candidateCookie, companyCookie, appId, shareId: cv.data.share.id, cvAccess: interview.data.application.cvAccess };
+}
+
+test('BUGFIX: share link público queda bloqueado mientras haya una entrevista activa', async () => {
+  // Reproducción del "verdadero bug" reportado: durante una entrevista, un
+  // tercero (o la propia empresa) abre /share/<id>#key=... y mandaría el
+  // formulario mínimo para pedir la vista. Antes se creaba un shareRequest
+  // sin applicationId y el candidato podía aprobarlo sin darse cuenta de
+  // que ya existía una entrevista formal con ese mismo CV.
+  const { shareId } = await setupInterviewScenario();
+  const attempt = await req(`/api/shares/${shareId}/requests`, { method: 'POST', body: {
+    viewerName: 'Reclutador externo', viewerEmail: 'externo@example.com', purpose: 'quiero ver el CV'
+  } });
+  assert.equal(attempt.res.status, 409);
+  assert.match(attempt.data.error, /entrevista activo/i);
+});
+
+test('BUGFIX: GET envelope requiere sesión válida cuando la solicitud es formal', async () => {
+  // El envelope generado durante una entrevista antes se podía bajar por
+  // cualquiera que conociera shareId + requestId (ambos accesibles vía API
+  // de aplicaciones). Ahora exige sesión de candidato dueño o empresa
+  // autorizada.
+  const { candidateCookie, companyCookie, appId, shareId, cvAccess } = await setupInterviewScenario();
+  const accepted = await req(`/api/applications/${appId}/cv-access`, { method: 'PATCH', cookie: candidateCookie, body: {
+    decision: 'accept', wrappedCvKey: { iv: 'cv-key-iv', ciphertext: 'wrapped-cv-key' }
+  } });
+  assert.equal(accepted.res.status, 200);
+  const envelope = await req(`/api/shares/${shareId}/envelopes`, { method: 'POST', cookie: candidateCookie, body: {
+    requestId: accepted.data.application.cvAccess.requestId,
+    alg: 'AES-GCM-256', iv: 'cv-iv', ciphertext: 'encrypted-cv-bytes', keyFingerprint: 'fp-cv',
+    contentType: 'application/pdf', ttlMinutes: 60 * 24
+  } });
+  assert.equal(envelope.res.status, 201);
+
+  // Sin sesión: rechazado
+  const anon = await req(`/api/shares/${shareId}/envelopes/${accepted.data.application.cvAccess.requestId}`);
+  assert.equal(anon.res.status, 403);
+
+  // Con sesión de la empresa dueña de la application: permitido
+  const asCompany = await req(`/api/shares/${shareId}/envelopes/${accepted.data.application.cvAccess.requestId}`, { cookie: companyCookie });
+  assert.equal(asCompany.res.status, 200);
+  assert.equal(asCompany.data.envelope.ciphertext, 'encrypted-cv-bytes');
+
+  // Con sesión del candidato dueño: permitido
+  const asCandidate = await req(`/api/shares/${shareId}/envelopes/${accepted.data.application.cvAccess.requestId}`, { cookie: candidateCookie });
+  assert.equal(asCandidate.res.status, 200);
+});
+
+test('BUGFIX: enrichApplication expone envelopeReady para distinguir accepted-con-cápsula', async () => {
+  // Antes el badge "Autorizado hasta ..." aparecía apenas cvAccess.status
+  // pasaba a 'accepted', aunque la entrega automática de la cápsula hubiera
+  // fallado y la empresa no pudiera ver nada. Este flag permite al frontend
+  // decir "Autorizado · esperando cápsula" hasta que llegue el envelope.
+  const { candidateCookie, companyCookie, appId, shareId, cvAccess } = await setupInterviewScenario();
+  const accepted = await req(`/api/applications/${appId}/cv-access`, { method: 'PATCH', cookie: candidateCookie, body: {
+    decision: 'accept', wrappedCvKey: { iv: 'cv-key-iv', ciphertext: 'wrapped-cv-key' }
+  } });
+  assert.equal(accepted.data.application.cvAccess.status, 'accepted');
+  assert.equal(accepted.data.application.cvAccess.envelopeReady, false, 'sin envelope, envelopeReady debe ser false');
+
+  await req(`/api/shares/${shareId}/envelopes`, { method: 'POST', cookie: candidateCookie, body: {
+    requestId: accepted.data.application.cvAccess.requestId,
+    alg: 'AES-GCM-256', iv: 'cv-iv', ciphertext: 'encrypted-cv-bytes', keyFingerprint: 'fp-cv',
+    contentType: 'application/pdf', ttlMinutes: 60 * 24
+  } });
+
+  const refreshed = await req('/api/applications', { cookie: companyCookie });
+  const enriched = refreshed.data.applications.find((a) => a.id === appId);
+  assert.equal(enriched.cvAccess.envelopeReady, true, 'con envelope activo, envelopeReady debe ser true');
 });

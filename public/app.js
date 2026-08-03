@@ -573,7 +573,7 @@
   // segundos y refresca SOLO la tabla de aplicaciones (no el resto del
   // panel) apenas detecta un cambio real.
   function appsFingerprint(applications) {
-    return (applications || []).map((a) => `${a.id}:${a.status}:${a.roomId}:${a.completedAt}:${a.cvAccess?.status}:${a.cvAccess?.expiresAt}:${a.cvAccess?.viewedAt}:${Boolean(a.cvAccess?.wrappedCvKey)}:${a.cvAccess?.keyMismatch}`).join('|');
+    return (applications || []).map((a) => `${a.id}:${a.status}:${a.roomId}:${a.completedAt}:${a.cvAccess?.status}:${a.cvAccess?.expiresAt}:${a.cvAccess?.viewedAt}:${Boolean(a.cvAccess?.wrappedCvKey)}:${Boolean(a.cvAccess?.envelopeReady)}:${a.cvAccess?.keyMismatch}`).join('|');
   }
 
   function startApplicationsLivePoll(scope, initialApplications) {
@@ -644,7 +644,14 @@
   function cvAccessBadge(a) {
     const cv = a.cvAccess;
     if (!cv || cv.status === 'none') return '<span class="muted small">—</span>';
-    if (cv.status === 'accepted') return `<span class="tag green">Autorizado hasta ${fmtDateTime(cv.expiresAt)}</span>`;
+    if (cv.status === 'accepted') {
+      // Bugfix: mostrar "esperando cápsula" cuando el candidato aceptó pero
+      // el envelope todavía no llegó (o expiró). Antes esta franja de tiempo
+      // aparecía como "Autorizado hasta ..." en verde, aunque la empresa no
+      // podía ver nada.
+      if (!cv.envelopeReady) return `<span class="tag orange">Autorizado · esperando cápsula</span>`;
+      return `<span class="tag green">Autorizado hasta ${fmtDateTime(cv.expiresAt)}</span>`;
+    }
     return `<span class="tag ${statusClass(cv.status)}">${statusLabel(cv.status)}</span>`;
   }
 
@@ -674,6 +681,14 @@
     if (cv.status === 'requested') return '<span class="tag orange">Esperando respuesta del candidato</span>';
     if (cv.status === 'declined') return '<span class="tag red">El candidato no autorizó el CV</span>';
     if (cv.status === 'accepted') {
+      // Bugfix: si el candidato aceptó pero el envelope no está disponible
+      // (falló la entrega automática, o venció la cápsula temporal), no
+      // ofrecemos "Ver CV autorizado" — se queda haciendo poll infinito sin
+      // feedback. Le decimos a la empresa qué está pasando y qué acción
+      // esperar del candidato.
+      if (!cv.envelopeReady) {
+        return `<span class="tag orange">Autorizado, esperando cápsula del candidato</span><p class="help" style="margin:4px 0 0">El candidato aceptó desde su panel, pero su navegador todavía no entregó la cápsula cifrada del CV. Pedile que abra su panel y toque "Reenviar CV a la empresa".</p>`;
+      }
       if (cv.keyMismatch) {
         const whoChanged = cv.keyMismatchSide === 'candidate'
           ? 'La llave del candidato cambió desde que aceptó (entró desde otro navegador o dispositivo)'
@@ -694,7 +709,14 @@
       parts.push(`<button class="btn small danger" data-action="cv-access-decline" data-id="${esc(a.id)}">Rechazar</button>`);
     }
     if (cv && cv.status === 'accepted') {
-      parts.push(`<button class="btn small ${cv.wrappedCvKey ? 'ghost' : 'primary'}" data-action="retry-cv-key" data-id="${esc(a.id)}">Reenviar CV a la empresa</button>`);
+      // Bugfix: antes solo destacábamos "Reenviar CV" cuando faltaba la llave
+      // envuelta. También hay que destacarlo cuando la cápsula no llegó o
+      // venció — si no, del lado de la empresa se ve el badge naranja
+      // "esperando cápsula" y del lado del candidato no hay nada llamativo
+      // que hacer.
+      const needsRetry = !cv.wrappedCvKey || !cv.envelopeReady;
+      parts.push(`<button class="btn small ${needsRetry ? 'primary' : 'ghost'}" data-action="retry-cv-key" data-id="${esc(a.id)}">Reenviar CV a la empresa</button>`);
+      if (needsRetry) parts.push(`<span class="tag orange" style="margin-left:6px">La empresa aún no puede ver tu CV — usá "Reenviar CV"</span>`);
     }
     if (a.terminal) parts.push(`<span class="tag ${statusClass(a.status)}">Proceso finalizado</span>`);
     else if (!parts.length) parts.push('<span class="muted small">Esperando empresa</span>');

@@ -721,6 +721,19 @@ function enrichApplication(app) {
     cvAccess.keyMismatch = false;
     cvAccess.keyMismatchSide = null;
   }
+  // Bugfix (badge que miente): la empresa antes veía "Autorizado hasta ..."
+  // apenas cvAccess.status pasaba a 'accepted', aunque la entrega de la
+  // cápsula hubiera fallado (por ejemplo, el candidato aceptó desde un
+  // navegador que no tenía el archivo o la llave local). Este flag distingue
+  // "aceptado formalmente" de "aceptado + hay cápsula descifrable esperando".
+  cvAccess.envelopeReady = Boolean(
+    cvAccess.requestId &&
+    db.envelopes.some((e) =>
+      e.requestId === cvAccess.requestId &&
+      e.status === 'active' &&
+      new Date(e.expiresAt) > new Date()
+    )
+  );
   return {
     ...clone(app),
     cvAccess,
@@ -1712,6 +1725,29 @@ async function handleApi(req, res, url) {
       const body = await readBody(req);
       const share = db.shares.find((s) => s.id === requestMatch[1]);
       if (!share || share.status !== 'active' || new Date(share.expiresAt) <= new Date()) return fail(res, 404, 'Link no disponible');
+      // Bugfix (link paralelo): si este share ya está atado a una entrevista
+      // con cvAccess activo (pendiente o autorizado), el único camino válido
+      // es el flujo formal desde /panel/empresa. Cerramos la creación de
+      // shareRequests públicos ad-hoc mientras dure esa ventana para que un
+      // tercero (o la propia empresa) no pueda saltarse el consentimiento
+      // explícito del candidato por la vía del link cifrado. Antes bastaba
+      // con abrir /share/<id>#key=<key>, mandar el form mínimo y esperar a
+      // que el candidato aprobara la solicitud "genérica" sin saber que ya
+      // existía una entrevista con ese mismo CV.
+      const lockedByApp = db.applications.some((a) => {
+        if (a.cvAccess?.shareId !== share.id) return false;
+        if (!['requested', 'accepted'].includes(a.cvAccess.status)) return false;
+        if (a.cvAccess.status === 'accepted') {
+          return a.cvAccess.expiresAt && new Date(a.cvAccess.expiresAt) > new Date();
+        }
+        const pending = db.shareRequests.find((r) => r.id === a.cvAccess.requestId);
+        return Boolean(pending && pending.status === 'pending' && new Date(pending.expiresAt) > new Date());
+      });
+      if (lockedByApp) {
+        audit(null, 'share_view_blocked_locked', 'share', share.id, { reason: 'application_in_progress', viewer: normalizeEmail(body.viewerEmail || '') || String(body.viewerName || '').slice(0, 100) });
+        saveState();
+        return fail(res, 409, 'Este CV ya está en un proceso de entrevista activo. La empresa involucrada debe pedirlo desde su panel — el link público queda bloqueado durante la ventana de autorización.');
+      }
       const reqRecord = {
         id: uid('rq'),
         shareId: share.id,
@@ -1800,6 +1836,28 @@ async function handleApi(req, res, url) {
       if (!share || share.status !== 'active') return fail(res, 404, 'Share no disponible');
       const envelope = db.envelopes.find((e) => e.shareId === share.id && e.requestId === envelopeGetMatch[2] && e.status === 'active' && new Date(e.expiresAt) > new Date());
       if (!envelope) return json(res, 202, { pending: true, message: 'La fuente aún no autorizó la cápsula cifrada o ya expiró.' });
+      // Bugfix (envelope público): cuando el envelope pertenece a una
+      // solicitud formal (shareRequest con applicationId), solo el candidato
+      // dueño o la empresa autorizada por él pueden descargarlo. Antes
+      // cualquiera con shareId + requestId lo bajaba, así que si un tercero
+      // conseguía esos dos IDs (por ejemplo, la empresa mirando su propia
+      // API de aplicaciones y luego pasando el requestId a alguien más),
+      // podía descifrar la cápsula. Los shareRequests públicos ad-hoc
+      // (sin applicationId) siguen siendo abiertos por diseño.
+      const reqRecord = db.shareRequests.find((r) => r.id === envelope.requestId);
+      if (reqRecord?.applicationId) {
+        const user = currentUser(req);
+        const app = db.applications.find((a) => a.id === reqRecord.applicationId);
+        const candidateId = user ? candidateForUser(user)?.id : null;
+        const companyId = user ? companyForUser(user)?.id : null;
+        const isOwner = candidateId && app && candidateId === app.candidateId;
+        const isCompany = companyId && app && companyId === app.companyId;
+        if (!isOwner && !isCompany) {
+          audit(user?.id || null, 'encrypted_capsule_denied', 'share', share.id, { requestId: envelope.requestId, reason: user ? 'wrong_scope' : 'no_session' });
+          saveState();
+          return fail(res, 403, 'Solo la empresa autorizada por el candidato puede descargar esta cápsula');
+        }
+      }
       audit(null, 'encrypted_capsule_delivered', 'share', share.id, { requestId: envelope.requestId, envelopeId: envelope.id });
       saveState();
       return json(res, 200, { envelope });
